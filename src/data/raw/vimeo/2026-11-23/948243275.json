@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Rocío Blas, directora de prácticas y empleo de la UEx",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/948243275?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Rocío Blas, directora de prácticas y empleo de la UEx\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 430,
+  "description": "",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1855330986-e521ff878ef3217c94cb8a506fda6c1e4726d5a95dba41c43aa6052d64ad4fbc-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1855330986-e521ff878ef3217c94cb8a506fda6c1e4726d5a95dba41c43aa6052d64ad4fbc-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2024-05-20 05:22:42",
+  "video_id": 948243275,
+  "uri": "/videos/948243275"
+}

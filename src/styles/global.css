@@ -261,35 +261,27 @@
   }
 
   .u-link {
-    text-decoration-line: underline;
-    text-decoration-thickness: 2px;
-    text-decoration-color: transparent;
-    text-underline-offset: 4px;
-    text-decoration-skip-ink: auto;
-    transition:
-      text-decoration-color 180ms ease,
-      color 180ms ease;
+    --u-link-hover-fg: var(--color-green);
+    text-decoration: none;
+    transition: color 160ms ease;
   }
 
-  .u-link:hover,
-  .u-link:focus-visible,
-  .group:hover .u-link {
-    text-decoration-color: currentColor;
+  footer .u-link,
+  .bg-ink .u-link {
+    --u-link-hover-fg: var(--color-lemon);
   }
 
-  footer a {
-    text-decoration-line: underline;
-    text-decoration-thickness: 2px;
-    text-decoration-color: transparent;
-    text-underline-offset: 4px;
-    text-decoration-skip-ink: auto;
-    transition:
-      text-decoration-color 180ms ease,
-      color 180ms ease;
+  .bg-cyan .u-link,
+  .bg-magenta .u-link {
+    --u-link-hover-fg: var(--color-ink);
   }
 
-  footer a:hover {
-    text-decoration-color: currentColor;
+  .bg-green .u-link {
+    --u-link-hover-fg: var(--color-lemon);
+  }
+
+  .u-link:focus-visible {
+    outline-color: var(--u-link-hover-fg);
   }
 
   .news-row[hidden] {
@@ -400,6 +392,36 @@
     text-underline-offset: 3px;
   }
 
+  .archive-video {
+    margin-top: 2rem;
+    border: 2px solid var(--color-ink);
+    background: var(--color-paper);
+  }
+
+  .archive-video a {
+    display: block;
+    text-decoration: none;
+  }
+
+  .archive-video img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom: 2px solid var(--color-ink);
+  }
+
+  .archive-video figcaption {
+    padding: 0.75rem 1rem;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .archive-video a:hover figcaption {
+    background: var(--color-lemon);
+  }
+
   .archive-prose ul,
   .archive-prose ol {
     margin-left: 1.25rem;
@@ -434,5 +456,15 @@
     aspect-ratio: 16 / 9;
     height: auto;
     margin: 1.5rem 0;
+  }
+}
+
+/* El color del hover debe ganar a las utilidades `text-*` de Tailwind.
+   Las capas mandan sobre la especificidad: por eso vive en `utilities`. */
+@layer utilities {
+  .u-link:hover,
+  .u-link:focus-visible,
+  .group:hover .u-link {
+    color: var(--u-link-hover-fg);
   }
 }

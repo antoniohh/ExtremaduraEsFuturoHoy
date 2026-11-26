@@ -43,7 +43,7 @@ const Heading = headingLevel;
     {showCta && (
       <a
         href={`/encuentros/${event.slug}/`}
-        class="label u-link mt-5 inline-flex items-center gap-2 hover:text-green"
+        class="label u-link mt-5 inline-flex items-center gap-2"
       >
         Ver encuentro
         <ArrowRight size={14} stroke-width={2} aria-hidden="true" />
@@ -61,7 +61,7 @@ const Heading = headingLevel;
       <div class="relative p-6 lg:col-span-7 lg:p-10">
         <span class="sticker absolute -right-2 top-4 lg:right-6">Asistencia libre</span>
         <div class="bracket-frame">
-          <Heading class="display max-w-2xl text-[clamp(2.7rem,5.2vw,5rem)]">
+          <Heading class="display max-w-2xl text-[clamp(2.2rem,4vw,3.6rem)] leading-[0.95]">
             {event.title}
           </Heading>
           {event.subtitle && (

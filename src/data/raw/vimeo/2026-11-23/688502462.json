@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Pilar Acosta Llera, CEO Gran Hotel \nDon Manuel.",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/688502462?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Pilar Acosta Llera, CEO Gran Hotel \nDon Manuel.\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 353,
+  "description": "Charla titulada «La Tenacidad»",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1394510724-a5278e546408eb7d95dff0f6054734f8886f4e10866c4503ced50feb174d6be5-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1394510724-a5278e546408eb7d95dff0f6054734f8886f4e10866c4503ced50feb174d6be5-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2022-03-15 13:04:35",
+  "video_id": 688502462,
+  "uri": "/videos/688502462"
+}

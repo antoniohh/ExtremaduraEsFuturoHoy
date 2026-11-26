@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Juan Fco. Sánchez Gordo, director general de Maxcolor y director de operaciones de Pi Medical",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/791200478?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Juan Fco. Sánchez Gordo, director general de Maxcolor y director de operaciones de Pi Medical\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 326,
+  "description": "«Ningún emprendimiento es sencillo»",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1591963988-6bced054dbeaa4fc746d05d44fe0621b41e69fc464f8658a665da4c895bcc09f-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1591963988-6bced054dbeaa4fc746d05d44fe0621b41e69fc464f8658a665da4c895bcc09f-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2023-01-20 10:31:34",
+  "video_id": 791200478,
+  "uri": "/videos/791200478"
+}

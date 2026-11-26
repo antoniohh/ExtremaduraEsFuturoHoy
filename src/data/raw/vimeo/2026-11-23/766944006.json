@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Francisco Espárrago Carande, director general y presidente de Señorío de Montanera",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/766944006?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Francisco Espárrago Carande, director general y presidente de Señorío de Montanera\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 296,
+  "description": "«Hay que innovar y mejorar»",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1539875270-683981ad054f1c18c9d6c7223c0bbe4a174ad35cca3f86069ace06ed3afedbc3-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1539875270-683981ad054f1c18c9d6c7223c0bbe4a174ad35cca3f86069ace06ed3afedbc3-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2022-11-03 11:31:03",
+  "video_id": 766944006,
+  "uri": "/videos/766944006"
+}

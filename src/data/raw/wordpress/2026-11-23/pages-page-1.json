@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1874,
+    "date": "2024-11-06T12:27:21",
+    "modified": "2025-04-07T10:04:59",
+    "slug": "instagram",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/",
+    "title": {
+      "rendered": "Inicio"
+    }
+  },
+  {
+    "id": 491,
+    "date": "2022-01-17T13:53:39",
+    "modified": "2022-01-17T13:53:39",
+    "slug": "your-profile",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/your-profile/",
+    "title": {
+      "rendered": "Your Profile"
+    }
+  },
+  {
+    "id": 490,
+    "date": "2022-01-17T13:51:42",
+    "modified": "2022-01-17T13:51:42",
+    "slug": "resetpass",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/resetpass/",
+    "title": {
+      "rendered": "Restablecer contraseña"
+    }
+  },
+  {
+    "id": 489,
+    "date": "2022-01-17T13:51:42",
+    "modified": "2022-01-17T13:51:42",
+    "slug": "lostpassword",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/lostpassword/",
+    "title": {
+      "rendered": "Contraseña perdida"
+    }
+  },
+  {
+    "id": 488,
+    "date": "2022-01-17T13:51:42",
+    "modified": "2022-01-17T13:51:42",
+    "slug": "register",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/register/",
+    "title": {
+      "rendered": "Registrarse"
+    }
+  },
+  {
+    "id": 487,
+    "date": "2022-01-17T13:51:42",
+    "modified": "2022-01-17T13:51:42",
+    "slug": "logout",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/logout/",
+    "title": {
+      "rendered": "Salir"
+    }
+  },
+  {
+    "id": 486,
+    "date": "2022-01-17T13:51:42",
+    "modified": "2022-01-17T13:51:42",
+    "slug": "login",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/login/",
+    "title": {
+      "rendered": "Acceder"
+    }
+  },
+  {
+    "id": 300,
+    "date": "2021-12-13T09:33:29",
+    "modified": "2024-11-07T09:48:53",
+    "slug": "ediciones-anteriores",
+    "status": "publish",
+    "type": "page",
+    "link": "https://www.hoyextremaduraesfuturo.es/ediciones-anteriores/",
+    "title": {
+      "rendered": "Ediciones anteriores"
+    }
+  }
+]

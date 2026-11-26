@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Extremadura es Futuro. Eugenio Manzano, CEO del Grupo Laura Otero",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/704173818?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Extremadura es Futuro. Eugenio Manzano, CEO del Grupo Laura Otero\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 253,
+  "description": "«Hay que tener paciencia»",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1422098205-fc4033e6bcc4757d5227550facc5c1561a0c1bb44ca049b74f095fb5aad91132-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1422098205-fc4033e6bcc4757d5227550facc5c1561a0c1bb44ca049b74f095fb5aad91132-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2022-04-28 10:45:24",
+  "video_id": 704173818,
+  "uri": "/videos/704173818"
+}

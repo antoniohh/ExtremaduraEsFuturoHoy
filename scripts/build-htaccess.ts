@@ -3,7 +3,7 @@ import path from "node:path";
 import type { Article } from "../src/lib/schema";
 
 const ROOT = process.cwd();
-const ARCHIVE_PATH = path.join(ROOT, "src", "data", "archive.json");
+const ARCHIVE_PATH = path.join(ROOT, "src", "data", "ediciones.json");
 const HTACCESS_PATH = path.join(ROOT, "public", ".htaccess");
 
 async function main() {
@@ -26,6 +26,7 @@ ErrorDocument 404 /404.html
 
 # Migración del WordPress original
 Redirect 301 /ediciones-anteriores/ /ediciones/
+Redirect 301 /youtube/ /videos/
 RedirectMatch 410 ^/(login|register|resetpass|your-profile)/?$
 
 ${redirects}

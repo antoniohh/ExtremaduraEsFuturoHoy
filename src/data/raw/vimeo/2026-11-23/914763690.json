@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Marta Fallola Sánchez-Herrera,  responsable del Servicio de Difusión de Cultura Científica en UEx",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/914763690?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Marta Fallola Sánchez-Herrera,  responsable del Servicio de Difusión de Cultura Científica en UEx\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 340,
+  "description": "«La sostenibilidad es un reto»",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1801481713-64974654f0434b5800be9366005a903043ae9364ba2c38ff4c864e67f37d673b-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1801481713-64974654f0434b5800be9366005a903043ae9364ba2c38ff4c864e67f37d673b-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2024-02-20 07:49:38",
+  "video_id": 914763690,
+  "uri": "/videos/914763690"
+}

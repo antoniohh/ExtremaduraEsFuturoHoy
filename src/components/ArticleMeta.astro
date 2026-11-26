@@ -16,7 +16,7 @@ const { article, showAuthor = true } = Astro.props;
     <>
       <span aria-hidden="true">/</span>
       {article.authorUrl ? (
-        <a href={article.authorUrl} class="u-link hover:text-ink" target="_blank" rel="noopener noreferrer">
+        <a href={article.authorUrl} class="u-link" target="_blank" rel="noopener noreferrer">
           {article.authorName}
         </a>
       ) : (

@@ -32,7 +32,7 @@ const updated = formatBuildTime(syncStatus.generatedAt);
       {NAV.map((item) => (
         <a
           href={item.href}
-          class="label u-link py-1 transition-colors hover:text-green"
+          class="label u-link py-1 transition-colors"
         >
           {item.label}
         </a>
@@ -60,14 +60,14 @@ const updated = formatBuildTime(syncStatus.generatedAt);
             {NAV.map((item) => (
               <a
                 href={item.href}
-                class="u-link border-b border-line py-3 font-sans text-sm font-semibold uppercase tracking-[0.08em] last:border-b-0 hover:text-green"
+                class="u-link border-b border-line py-3 font-sans text-sm font-semibold uppercase tracking-[0.08em] last:border-b-0"
               >
                 {item.label}
               </a>
             ))}
             <a
               href="/sobre-el-proyecto/"
-              class="u-link border-b border-line py-3 font-sans text-sm font-semibold uppercase tracking-[0.08em] hover:text-green"
+              class="u-link border-b border-line py-3 font-sans text-sm font-semibold uppercase tracking-[0.08em]"
             >
               Sobre el proyecto
             </a>
@@ -78,7 +78,7 @@ const updated = formatBuildTime(syncStatus.generatedAt);
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="label u-link text-muted hover:text-ink"
+                class="label u-link text-muted"
               >
                 {link.short}
               </a>

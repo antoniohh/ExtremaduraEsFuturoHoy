@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
-import { SITE } from "../lib/site";
 ---
 
 <BaseLayout
@@ -30,16 +29,17 @@ import { SITE } from "../lib/site";
         <h2 class="display mt-3 text-4xl">Cuéntanos tu historia</h2>
         <p class="serif mt-4 text-lg leading-relaxed text-ink/75">
           Si tienes un proyecto, una empresa o una trayectoria que encaje con el
-          espíritu del proyecto, escríbenos por Instagram. Leemos todos los
-          mensajes, aunque no siempre podamos responder el mismo día.
+          espíritu del proyecto, escríbenos a través del canal de contacto del
+          diario. Leemos todos los mensajes, aunque no siempre podamos responder
+          el mismo día.
         </p>
         <a
-          href={SITE.social.instagram}
+          href="https://areapersonal.hoy.es/gestion/contacto.html"
           target="_blank"
           rel="noopener noreferrer"
           class="label mt-6 inline-flex items-center gap-3 border-2 border-ink bg-ink px-4 py-3 text-paper transition-colors hover:bg-green"
         >
-          Escribir por Instagram
+          Escribir al proyecto
           <span aria-hidden="true">→</span>
         </a>
       </section>

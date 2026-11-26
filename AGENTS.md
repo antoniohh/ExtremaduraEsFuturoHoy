@@ -11,7 +11,7 @@ Este documento define la arquitectura, las restricciones y las decisiones de dis
 
 - **Astro 7** con salida estática. **No React**, no islas, no SPA.
 - **TypeScript estricto**, **Tailwind CSS 4**, **Lucide**, **Pagefind**, **Zod** y **Sharp**.
-- **Node.js 22+** y **pnpm 11+**.
+- **Node.js 22+** y **npm 10+**.
 - El contenido vive en JSON versionado. Las imágenes viven en `public/media/` y también se versionan.
 - El build diario **no depende del WordPress antiguo**. Los scripts `import:*` son de recuperación puntual.
 - No se inventan cifras, testimonios, clientes, premios ni resultados.
@@ -24,39 +24,31 @@ Este documento define la arquitectura, las restricciones y las decisiones de dis
 ## 2. Arquitectura
 
 ```text
-Fuentes
-  HOY (temática + autor)
-  WordPress (REST + AJAX)
-  Instagram / YouTube / TikTok
-        │
-        ▼
-scripts/*.ts
-  sync · import-archive · import-social · import-tiktok
-  validate · build-htaccess
-        │
-        ▼
-src/data/*.json + public/media/*
-        │
-        ▼
-Astro build
-  207 páginas · sitemaps · RSS · JSON-LD
-  Pagefind · public/.htaccess
-        │
-        ▼
-dist/ → GitHub Actions → IONOS
+HOY (temática + autor) ──┐
+RSS del canal de YouTube ─┴─► npm run sync ─► src/data/*.json
+                                              + public/media/
+WordPress 2021-2025 ──► ediciones.json (congelado)
+Encuentros ──► encuentros.json (congelado)
+
+npm run validate ─► npm run build ─► dist/ ─► GitHub Actions ─► IONOS
 ```
 
 ### Flujo de publicación
 
 1. GitHub Actions se ejecuta a las **01:00 Europe/Madrid**, con `workflow_dispatch` o push.
-2. `pnpm sync` actualiza solo las piezas de HOY 2026.
-3. `pnpm validate` valida los JSON con Zod.
-4. `pnpm build` genera `.htaccess`, HTML, sitemaps, RSS y Pagefind.
-5. El artefacto `dist` se despliega en IONOS por FTP/SFTP.
+2. `npm run sync` añade las **piezas nuevas de HOY** y los **vídeos nuevos del canal**. Nunca borra lo ya guardado.
+3. `npm run validate` comprueba esquemas, duplicados, imágenes y mínimos.
+4. Si hay cambios, el workflow **commitea los JSON y las imágenes nuevas** al repositorio con `[skip ci]`. Sin este paso, lo capturado solo viviría en la web publicada y podría perderse cuando HOY retire la pieza.
+5. `npm run build` genera `.htaccess`, HTML, sitemaps, RSS y Pagefind.
+6. El artefacto `dist` se despliega en IONOS por FTP/SFTP.
 
 ### Regla de oro
 
-**No añadir `import:archive`, `import:social` ni `import:tiktok` al workflow diario.** Dependen del WordPress antiguo y ya se ejecutaron para generar los datos actuales. Si se vuelven a ejecutar, hacerlo de forma manual y revisar el diff.
+**Solo hay dos capturas automáticas: HOY y el RSS de YouTube.** Todo lo demás
+(`ediciones.json`, `encuentros.json`) está congelado y se edita a mano si algún
+día hace falta. Instagram y TikTok están fuera del sitio como secciones: no hay
+scripts ni datos para ellos. Los enlaces externos a las tres redes se mantienen
+en el footer y en el menú móvil.
 
 ---
 
@@ -76,22 +68,19 @@ dist/ → GitHub Actions → IONOS
 | Hosting | IONOS estático |
 
 ```bash
-pnpm install
-pnpm dev             # http://localhost:4321
-pnpm sync            # HOY 2026
-pnpm import:archive  # WordPress 2021–2025 (manual)
-pnpm import:social   # Instagram + YouTube (manual)
-pnpm import:tiktok   # TikTok desde la caché (manual)
-pnpm validate        # Zod
-pnpm check           # Astro + TypeScript
-pnpm build           # .htaccess + Astro + Pagefind
-pnpm preview
+npm install        # instala con package-lock.json
+npm run dev        # http://localhost:4321
+npm run sync       # HOY + RSS de YouTube (diario, incremental)
+npm run validate   # esquemas, duplicados, imágenes y mínimos
+npm run check      # Astro + TypeScript
+npm run build      # .htaccess + Astro + Pagefind
+npm run preview    # sirve el build final
 ```
 
 Antes de terminar cualquier cambio:
 
 ```bash
-pnpm check && pnpm validate && pnpm build
+npm run check && npm run validate && npm run build
 ```
 
 ---
@@ -102,22 +91,21 @@ pnpm check && pnpm validate && pnpm build
 
 | Fichero | Contenido | Volumen |
 | :--- | :--- | ---: |
-| `src/data/articles.json` | HOY 2026 | 16 |
-| `src/data/archive.json` | Archivo WordPress 2021–2025 | 183 |
-| `src/data/social.json` | Instagram | 243 |
-| `src/data/youtube.json` | YouTube | 133 |
-| `src/data/tiktok.json` | TikTok | 72 |
-| `src/data/events.json` | Encuentros y citas | 7 |
-| `src/data/sync-status.json` | Última sincronización de HOY | — |
+| `src/data/noticias-hoy.json` | HOY, crece con el sync diario | 39 |
+| `src/data/ediciones.json` | Archivo WordPress 2021–2025, congelado | 183 |
+| `src/data/videos.json` | Vídeos del canal, crece con el sync diario | 133 |
+| `src/data/encuentros.json` | Catálogo de encuentros, congelado | 99 |
+| `src/data/sync-status.json` | Última sincronización | — |
+| `src/data/raw/` | Evidencia cruda de la gran captura de noviembre | — |
 
 ### Totales editoriales
 
-- **199 noticias** = 16 HOY + 183 archivo.
-- **53 entrevistas**.
-- **94 piezas de encuentros**.
-- **52 reportajes**.
-- **7 eventos** con página propia.
-- **207 páginas** generadas.
+- **222 piezas** = 39 HOY + 183 ediciones.
+- **95 entrevistas**.
+- **127 encuentros**.
+- Solo existen esos dos tipos: no hay “reportaje”.
+- **99 registros de encuentro**: 7 eventos con página, 89 ediciones con vídeo y 3 crónicas.
+- **204 páginas** generadas.
 
 ### Esquema de artículo
 
@@ -141,7 +129,7 @@ type Article = {
   categories: string[];
   publishedAt: string;
   modifiedAt: string;
-  kind: "entrevista" | "encuentro" | "reportaje";
+  kind: "entrevista" | "encuentro";
   tags: string[];
   featured: boolean;
   fetchedAt: string;
@@ -150,22 +138,28 @@ type Article = {
 
 ### Clasificación
 
-- **HOY 2026**
+Solo hay dos tipos de pieza: `entrevista` y `encuentro`.
+
+- **HOY 2025–2026**
   - `encuentro` si la URL contiene `encuentro`, termina en `-ga.html` o el título incluye “así fue el encuentro” / “charla-coloquio”.
-  - `entrevista` si el título lleva «», contiene “entrevista” o el extracto incluye “cuenta”, “habla”, “conversamos”, “explica”, etc.
-  - `reportaje` en el resto.
+  - `entrevista` en el resto.
 - **Archivo WordPress**
   - categoría `Encuentros` → `encuentro`.
-  - títulos con “encuentro”, “foro”, “jornada”, “charla” o “coloquio” → `encuentro`.
-  - señales de entrevista → `entrevista`.
-  - resto → `reportaje`.
-- Los `News` del WordPress se dividieron en entrevistas y reportajes; no volver a meter todos en entrevistas.
+  - títulos con “encuentro”, “foro”, “jornada”, “charla”, “coloquio” o señales de convocatoria (premios, inscripciones, programas, ferias) → `encuentro`.
+  - `entrevista` en el resto.
+- La URL de cada ficha del archivo sale del tipo: `/entrevistas/[slug]/` o `/encuentros/[slug]/`.
 
-### Eventos
+### Encuentros
 
-Cada evento de `events.json` genera una página `/encuentros/[slug]/`. Campos: `slug`, `title`, `subtitle`, `date`, `time`, `place`, `city`, `province`, `description`, `speakers`, `articleSlug`, `videoUrl`, `image`, `status` (`upcoming` / `past`), `registrationUrl`.
+`encuentros.json` es el catálogo canónico y distingue tres tipos:
 
-Los eventos recuperados de Instagram están en `events.json`; sus imágenes están en `public/media/instagram/`.
+- **`evento`** (7): cita con página `/encuentros/[slug]/`, cartel, ponentes y estado.
+- **`edicion`** (89): sesión histórica grabada, con ponente, cargo, ficha y vídeo de Vimeo.
+- **`cronica`** (3): pieza sobre un foro o encuentro sin sesión grabada.
+
+Campos principales: `id`, `tipo`, `slug`, `title`, `speaker`, `role`, `date`, `time`, `place`, `city`, `province`, `description`, `speakers`, `articleSlug`, `videoUrl`, `vimeoId`, `videoThumbnail`, `image`, `status`, `registrationUrl`, `sourceRefs`, `provenance` y `media`.
+
+Las 89 ediciones están contrastadas con la página “Ediciones anteriores” del WordPress. Los iframes de Vimeo se sustituyen por miniatura local + enlace.
 
 ---
 
@@ -173,16 +167,13 @@ Los eventos recuperados de Instagram están en `events.json`; sus imágenes est�
 
 | Ruta | Contenido |
 | :--- | :--- |
-| `/` | Portada: lead, último, río, voces, redes, archivo |
-| `/noticias/` | 199 piezas agrupadas por año |
-| `/noticias/[slug]/` | Ficha local del archivo 2021–2025 |
-| `/entrevistas/` | 53 entrevistas |
-| `/encuentros/` | Eventos recientes + archivo de encuentros |
-| `/encuentros/[slug]/` | Detalle de evento |
-| `/instagram/` | 243 publicaciones |
-| `/youtube/` | 133 vídeos |
-| `/tiktok/` | 72 vídeos |
-| `/ediciones/` | Archivo por año |
+| `/` | Portada: lead, último, río, voces, vídeos, archivo |
+| `/entrevistas/` | 94 entrevistas |
+| `/entrevistas/[slug]/` | Ficha local de las entrevistas del archivo |
+| `/encuentros/` | 7 eventos + 89 ediciones con vídeo + 3 crónicas |
+| `/encuentros/[slug]/` | Detalle de evento o ficha de encuentro del archivo |
+| `/videos/` | 133 vídeos de YouTube con miniatura local |
+| `/ediciones/` | Archivo completo por año: 222 piezas |
 | `/sobre-el-proyecto/` | Proyecto y equipo |
 | `/colaboradores/` | Instituciones |
 | `/contacto/` | Canales de contacto |
@@ -221,37 +212,64 @@ Las fuentes se autoalojan en `public/fonts/`. No cargar Google Fonts en producci
 
 ### Cabeceras
 
-- `SectionHeader` (Noticias, Entrevistas, Encuentros, Archivo, Buscar): banda de color con **solo el título grande**; descripción y acciones debajo.
-- `SocialHeader` (Instagram, YouTube, TikTok): misma estructura, mismo padding (`py-6 lg:py-8`), mismo tamaño de título (`clamp(3.4rem,9vw,7.5rem)`) y misma proporción de banda. El color cambia por plataforma; el identificador `Cuenta oficial / @handle` va **debajo** del título.
-- No volver a meter el handle, la descripción o el botón dentro de la banda de color: desplazan el título y rompen la alineación con las secciones.
+- `SectionHeader` (Entrevistas, Encuentros, Vídeos, Ediciones, Buscar): banda de color con **solo el título grande**; descripción y acciones debajo.
 
 ### Título principal de portada
 
 - El H1 completo va dentro de un bloque `bg-lemon` con padding coherente.
 - No volver a resaltar solo el nombre: la cobertura debe ser total.
-- El subrayado del hover debe funcionar sobre el bloque amarillo.
+- Los enlaces sobre el bloque amarillo cambian a verde en el hover: debe seguir leyéndose bien.
 
 ### Hovers
 
-Todos los enlaces de texto usan `.u-link`:
+Todos los enlaces de texto usan `.u-link`, sin subrayado y sin bloque de fondo.
+El hover es **solo cambio de color**, con una transición corta:
 
 ```css
-text-decoration-line: underline;
-text-decoration-thickness: 2px;
-text-decoration-color: transparent;
-text-underline-offset: 4px;
+.u-link {
+  --u-link-hover-fg: var(--color-green);
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+footer .u-link,
+.bg-ink .u-link {
+  --u-link-hover-fg: var(--color-lemon);
+}
+
+.bg-cyan .u-link,
+.bg-magenta .u-link {
+  --u-link-hover-fg: var(--color-ink);
+}
+
+.bg-green .u-link {
+  --u-link-hover-fg: var(--color-lemon);
+}
 ```
 
-En hover/focus se aplica `text-decoration-color: currentColor`. El footer replica los mismos valores. Los botones usan hover de fondo, no subrayado.
+El color debe vivir en `@layer utilities` para ganar a las clases `text-*` de
+Tailwind:
 
-No introducir `hover:underline` con otros offsets ni pseudo-elementos con `bottom: -5px`.
+```css
+@layer utilities {
+  .u-link:hover,
+  .u-link:focus-visible,
+  .group:hover .u-link {
+    color: var(--u-link-hover-fg);
+  }
+}
+```
+
+No volver a meter bloques de tinta o limón detrás del texto: en la cabecera
+quedan como chips y resultan demasiado pesados. Tampoco subrayados con offsets.
+Los botones mantienen su hover de fondo propio.
 
 ### Componentes
 
 - `Masthead`, `Ticker`, `Footer`
-- `SectionHeader`, `SocialHeader`
+- `SectionHeader`
 - `LeadStory`, `NewsRow`, `InterviewCard`
-- `EventPoster`, `SocialTile`, `VideoCard`
+- `EventPoster`, `VideoCard`
 - `TypeChip`, `ArrowLink`, `Breadcrumbs`, `ArticleMeta`
 
 ---
@@ -264,9 +282,9 @@ No introducir `hover:underline` con otros offsets ni pseudo-elementos con `botto
 - JSON-LD: `Organization`, `WebSite`, `CollectionPage`, `ItemList`, `NewsArticle`, `Event`, `VideoObject`, `BreadcrumbList`.
 - Sitemap automático; se excluyen `/buscar/` y legales.
 - `robots.txt` con sitemap.
-- `.htaccess` generado con **184 redirecciones 301** (183 piezas + `/ediciones-anteriores/`).
+- `.htaccess` generado con **185 redirecciones 301** (183 piezas + `/ediciones-anteriores/` + `/youtube/` → `/videos/`).
 - Imágenes con `alt`, dimensiones, `srcset` y crédito.
-- Pagefind indexa 207 páginas.
+- Pagefind indexa 204 páginas.
 - No crear páginas de etiquetas vacías ni duplicar listados por query.
 
 ---
@@ -292,8 +310,9 @@ No introducir `hover:underline` con otros offsets ni pseudo-elementos con `botto
 - cron `0 0 * * *` (01:00 en invierno, 02:00 en verano).
 - `workflow_dispatch`.
 - push a `main`.
-- `pnpm sync` → `pnpm validate` → `pnpm build`.
+- `npm run sync` → `npm run validate` → commit de los datos → `npm run build`.
 - artefacto `dist` + deploy FTP.
+- El paso de commit usa `permissions: contents: write` y `[skip ci]` en el mensaje para no disparar otra build. Si `main` tiene protección de rama, hay que permitir el push de `github-actions[bot]`.
 
 ### Secretos
 
@@ -306,7 +325,7 @@ FTP_REMOTE_DIR
 
 ### Generación de `.htaccess`
 
-`scripts/build-htaccess.ts` lee `src/data/archive.json` y escribe `public/.htaccess` con:
+`scripts/build-htaccess.ts` lee `src/data/ediciones.json` y escribe `public/.htaccess` con:
 - `ErrorDocument 404`.
 - redirección de `/ediciones-anteriores/`.
 - 410 para login/register/resetpass.
@@ -331,7 +350,7 @@ No editar `public/.htaccess` a mano: se regenera en cada build.
 - Mantén el estilo visual y los tokens existentes.
 - No introduzcas React, jQuery, Bootstrap ni un backend.
 - No cambies las fuentes ni los colores sin aprobación.
-- No rompas la alineación de `SectionHeader` y `SocialHeader`.
+- No rompas la alineación de `SectionHeader`.
 - No cambies el sistema `.u-link`.
 - No elimines páginas de archivo ni redirecciones.
 - No borres imágenes de `public/media/` sin revisar referencias.
@@ -341,19 +360,18 @@ No editar `public/.htaccess` a mano: se regenera en cada build.
 ### Después de tocar
 
 ```bash
-pnpm check
-pnpm validate
-pnpm build
+npm run check
+npm run validate
+npm run build
 ```
 
 Y revisa:
 
-- 207 páginas.
+- 204 páginas.
 - 0 incidencias de H1/JSON-LD/descripciones/alt/enlaces.
-- 184 redirecciones en `.htaccess`.
+- 185 redirecciones en `.htaccess`.
 - Que `/entrevistas/` no incluya encuentros.
-- Que `/encuentros/` incluya los eventos de `events.json` y el archivo.
-- Que las cabeceras de redes mantengan la misma proporción que las secciones.
+- Que `/encuentros/` incluya los eventos de `encuentros.json` y el archivo.
 
 ### Checklist de contenido
 
@@ -369,24 +387,25 @@ Y revisa:
 
 ## 11. Limitaciones conocidas
 
-- **TikTok:** 72 vídeos recuperados de la caché del WordPress; la cuenta tiene 225. Los 153 restantes necesitan API oficial o acceso.
 - **Formulario de contacto:** pendiente de conectar.
 - **Textos legales:** borradores `noindex`.
 - **Fichas de protagonistas y empresas:** planificadas, no implementadas.
 - **CMS:** no hay CMS; el contenido editorial se edita en JSON/MDX y Git.
 - **Despliegue:** pendiente de configurar los secretos FTP de IONOS.
-- **Tamaño del build:** ~77 MB por las 243 imágenes de Instagram y las 183 del archivo. Las listas usan `loading="lazy"`.
+- **Tamaño del build:** ~33 MB de media local (975 archivos). Las listas usan `loading="lazy"`.
 
 ---
 
-## 12. Criterio de aceptación de la v1.0.0
+## 12. Criterio de aceptación de la v1.3.0
 
-- 199 noticias, 53 entrevistas, 94 piezas de encuentros y 7 eventos.
-- 243 Instagram, 133 YouTube y 72 TikTok.
-- 207 páginas y 184 redirecciones.
+- 222 piezas: 39 HOY + 183 ediciones, repartidas en 95 entrevistas y 127 encuentros.
+- 99 registros de encuentro: 7 eventos, 89 ediciones y 3 crónicas.
+- 133 vídeos con miniatura local.
+- 204 páginas y 185 redirecciones.
+- El sync diario incorpora piezas de HOY y vídeos del canal sin borrar nada.
 - Cabeceras alineadas y hover unificado.
-- `pnpm check`, `pnpm validate` y `pnpm build` en verde.
+- `npm run check`, `npm run validate` y `npm run build` en verde.
 - Lighthouse: 92/100/100/100.
 - Sin incidencias de H1, JSON-LD, descripciones, alt o enlaces internos.
 
-El tag `v1.0.0` queda reservado al responsable del repositorio.
+El tag queda reservado al responsable del repositorio.

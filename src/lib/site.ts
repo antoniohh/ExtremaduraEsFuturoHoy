@@ -3,7 +3,7 @@ export const SITE = {
   shortName: "EEFH",
   url: "https://www.hoyextremaduraesfuturo.es",
   description:
-    "Noticias, entrevistas y encuentros de Extremadura es Futuro HOY, el proyecto de Diario HOY, la Universidad de Extremadura y la Alianza Extremadura.",
+    "Entrevistas, encuentros y vídeos de Extremadura es Futuro HOY, el proyecto de Diario HOY, la Universidad de Extremadura y la Alianza Extremadura.",
   author: "Daniel Vaquerizo",
   social: {
     instagram: "https://www.instagram.com/extremaduraesfuturohoy/",
@@ -17,12 +17,9 @@ export const SITE = {
 } as const;
 
 export const NAV = [
-  { href: "/noticias/", label: "Noticias" },
   { href: "/entrevistas/", label: "Entrevistas" },
   { href: "/encuentros/", label: "Encuentros" },
-  { href: "/instagram/", label: "Instagram" },
-  { href: "/youtube/", label: "YouTube" },
-  { href: "/tiktok/", label: "TikTok" },
+  { href: "/videos/", label: "Vídeos" },
   { href: "/ediciones/", label: "Ediciones" },
 ] as const;
 
@@ -63,11 +60,9 @@ export const PARTNERS = [
 export const KIND_LABEL = {
   entrevista: "Entrevista",
   encuentro: "Encuentro",
-  reportaje: "Reportaje",
 } as const;
 
 export const KIND_COLOR = {
   entrevista: "bg-cyan",
   encuentro: "bg-magenta",
-  reportaje: "bg-green",
 } as const;

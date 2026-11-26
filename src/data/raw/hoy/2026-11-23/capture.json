@@ -1,0 +1,280 @@
+{
+  "generatedAt": "2026-11-22T23:53:17.015Z",
+  "sources": {
+    "tematica": "https://www.hoy.es/tematicas/extremadura-es-futuro-hoy.html",
+    "autor": "https://www.hoy.es/autor/daniel-vaquerizo-7580",
+    "authorPages": [
+      "https://www.hoy.es/autor/daniel-vaquerizo-7580.html",
+      "https://www.hoy.es/autor/daniel-vaquerizo-7580/pagina-1.html",
+      "https://www.hoy.es/autor/daniel-vaquerizo-7580/pagina-2.html"
+    ]
+  },
+  "articles": [
+    {
+      "id": "francisco-jose-metafora-visual-extremadura-futuro-20261117113139-nt",
+      "url": "https://www.hoy.es/economia/francisco-jose-metafora-visual-extremadura-futuro-20261117113139-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/francisco-jose-metafora-visual-extremadura-futuro-20261117113139-nt.html",
+      "sha256": "d9dc719f960305a6cdcda3eb510b25e2f13a060d01c20bc7f53f21ffb8271837",
+      "bytes": 373191
+    },
+    {
+      "id": "guadalupe-alcaniz-aceitunas-jope-extremadura-futuro-20261110165044-nt",
+      "url": "https://www.hoy.es/economia/guadalupe-alcaniz-aceitunas-jope-extremadura-futuro-20261110165044-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/guadalupe-alcaniz-aceitunas-jope-extremadura-futuro-20261110165044-nt.html",
+      "sha256": "578093dffbba240888ac5a036bac55f8a1674445d44fdaa3e0e99a0ff51a1f56",
+      "bytes": 367677
+    },
+    {
+      "id": "juegos-mesa-little-house-extremadura-futuro-20261103110334-nt",
+      "url": "https://www.hoy.es/economia/juegos-mesa-little-house-extremadura-futuro-20261103110334-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/juegos-mesa-little-house-extremadura-futuro-20261103110334-nt.html",
+      "sha256": "922b93aa9a5188c1ece2eb49d55a9c7b93ae5209841f6d1c818fc81239fa2b1b",
+      "bytes": 378855
+    },
+    {
+      "id": "encuentro-extremadura-futuro-productora-the-glow-20261022220643-ga",
+      "url": "https://www.hoy.es/extremadura/encuentro-extremadura-futuro-productora-the-glow-20261022220643-ga.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/encuentro-extremadura-futuro-productora-the-glow-20261022220643-ga.html",
+      "sha256": "1a2f8f87756bade1615e11b245f96548993ed82b1388aa618e2aebc3da1e2f1e",
+      "bytes": 340730
+    },
+    {
+      "id": "pilar-diaz-pardo-exito-the-glow-trabajar-20261022201600-nt",
+      "url": "https://www.hoy.es/extremadura/pilar-diaz-pardo-exito-the-glow-trabajar-20261022201600-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/pilar-diaz-pardo-exito-the-glow-trabajar-20261022201600-nt.html",
+      "sha256": "3e45bfbacc3b0ddcab16e256ba05271603d80074d800c56d7c054abcd609e593",
+      "bytes": 341481
+    },
+    {
+      "id": "azzurea-joyas-cati-moran-montijo-extremadura-futuro-20261020110613-nt",
+      "url": "https://www.hoy.es/economia/azzurea-joyas-cati-moran-montijo-extremadura-futuro-20261020110613-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/azzurea-joyas-cati-moran-montijo-extremadura-futuro-20261020110613-nt.html",
+      "sha256": "0b8817da97001375c1cdae674b9c53337e4f0747a8ed31b82a07c61cd105e358",
+      "bytes": 358961
+    },
+    {
+      "id": "el-bar-old-school-food-extremadura-futuro-20261013124311-nt",
+      "url": "https://www.hoy.es/economia/el-bar-old-school-food-extremadura-futuro-20261013124311-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/el-bar-old-school-food-extremadura-futuro-20261013124311-nt.html",
+      "sha256": "c104901812283005f060111b1d237b07eba94e4c8af97939d5bc62298a9c1199",
+      "bytes": 374333
+    },
+    {
+      "id": "terracota-merida-empresa-artesania-extremadura-futuro-20261006114512-nt",
+      "url": "https://www.hoy.es/economia/terracota-merida-empresa-artesania-extremadura-futuro-20261006114512-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/terracota-merida-empresa-artesania-extremadura-futuro-20261006114512-nt.html",
+      "sha256": "d6ede7e47fa12d2a6077672a8ce77ada67446003b6e9f2eca6b3b7209daf3ccf",
+      "bytes": 364313
+    },
+    {
+      "id": "arancha-emprendedora-zazu-tesoros-extremadura-futuro-20260922124913-nt",
+      "url": "https://www.hoy.es/economia/arancha-emprendedora-zazu-tesoros-extremadura-futuro-20260922124913-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/arancha-emprendedora-zazu-tesoros-extremadura-futuro-20260922124913-nt.html",
+      "sha256": "9d2975196694365f9056937a811e35ffa8888ad552534476359cf8f1ecdac395",
+      "bytes": 351719
+    },
+    {
+      "id": "club-extremeno-nacido-pandemia-cuenta-296-licencias-20260915131931-nt",
+      "url": "https://www.hoy.es/economia/club-extremeno-nacido-pandemia-cuenta-296-licencias-20260915131931-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/club-extremeno-nacido-pandemia-cuenta-296-licencias-20260915131931-nt.html",
+      "sha256": "84b84f1443e07349514d1a72184d453ed79b3c62ac07b971978746d8aa30f478",
+      "bytes": 360510
+    },
+    {
+      "id": "encuentros-universidad-referentes-extremadura-futuro-hoy-20260828130942-nt",
+      "url": "https://www.hoy.es/economia/encuentros-universidad-referentes-extremadura-futuro-hoy-20260828130942-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/encuentros-universidad-referentes-extremadura-futuro-hoy-20260828130942-nt.html",
+      "sha256": "19a062076e5e5f2ecc79eb7b047aca7d5f9330023ff6205173156d34e2e41851",
+      "bytes": 348605
+    },
+    {
+      "id": "mujeres-empresarias-emprendedoras-extremadura-futuro-hoy-20260722130942-nt",
+      "url": "https://www.hoy.es/economia/mujeres-empresarias-emprendedoras-extremadura-futuro-hoy-20260722130942-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/mujeres-empresarias-emprendedoras-extremadura-futuro-hoy-20260722130942-nt.html",
+      "sha256": "5881de7307b4f49c863fad70ed4b1c3f17452bcbd81a423c46f3049b83aad953",
+      "bytes": 349379
+    },
+    {
+      "id": "emprendimiento-exito-extremadura-futuro-hoy-20260713130942-nt",
+      "url": "https://www.hoy.es/economia/emprendimiento-exito-extremadura-futuro-hoy-20260713130942-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/emprendimiento-exito-extremadura-futuro-hoy-20260713130942-nt.html",
+      "sha256": "3fe6b7b8a338b559b80cac596914ded31788b3d4940dc31fce3d8f48564322cb",
+      "bytes": 358848
+    },
+    {
+      "id": "ivan-rosado-codice-gestion-informacion-extremadura-futuro-20260526132104-nt",
+      "url": "https://www.hoy.es/economia/ivan-rosado-codice-gestion-informacion-extremadura-futuro-20260526132104-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/ivan-rosado-codice-gestion-informacion-extremadura-futuro-20260526132104-nt.html",
+      "sha256": "0ed4e25b44c07ceea1fee82669c01470a2219ff6e1480249188b93efbef3f388",
+      "bytes": 347142
+    },
+    {
+      "id": "vicente-vilaplana-empresa-pasion-extremadura-futuro-20260504132743-nt",
+      "url": "https://www.hoy.es/economia/vicente-vilaplana-empresa-pasion-extremadura-futuro-20260504132743-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/vicente-vilaplana-empresa-pasion-extremadura-futuro-20260504132743-nt.html",
+      "sha256": "16fdba1b36b41ad75eca78d58afb353b5462ca5871e3c837d7243bbc8a9c514e",
+      "bytes": 339228
+    },
+    {
+      "id": "bea-reina-wanderlust-empresa-extremadura-futuro-20260427144147-nt",
+      "url": "https://www.hoy.es/economia/bea-reina-wanderlust-empresa-extremadura-futuro-20260427144147-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/bea-reina-wanderlust-empresa-extremadura-futuro-20260427144147-nt.html",
+      "sha256": "05192cff3c6e1a3d367ed35c4160c0d7bc037056dd12ce34f4669f112b578393",
+      "bytes": 339466
+    },
+    {
+      "id": "ramon-huertas-emprender-pasion-extremadura-futuro-20260407131130-nt",
+      "url": "https://www.hoy.es/economia/ramon-huertas-emprender-pasion-extremadura-futuro-20260407131130-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/ramon-huertas-emprender-pasion-extremadura-futuro-20260407131130-nt.html",
+      "sha256": "70e610fa9526eb254e1852614949b8f66aa71ee53a8762f85cca93d70356aba6",
+      "bytes": 338721
+    },
+    {
+      "id": "jose-manuel-ceberino-padre-pudo-emprender-peor-20260316144324-nt",
+      "url": "https://www.hoy.es/economia/jose-manuel-ceberino-padre-pudo-emprender-peor-20260316144324-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/jose-manuel-ceberino-padre-pudo-emprender-peor-20260316144324-nt.html",
+      "sha256": "56e94e9c0b97f181211df654e623eea8930dc318976190ccec8477cf52fcbdb4",
+      "bytes": 340867
+    },
+    {
+      "id": "augusto-sanchez-fundador-sirocografia-volver-extremadura-manera-20260309200945-nt",
+      "url": "https://www.hoy.es/economia/augusto-sanchez-fundador-sirocografia-volver-extremadura-manera-20260309200945-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/augusto-sanchez-fundador-sirocografia-volver-extremadura-manera-20260309200945-nt.html",
+      "sha256": "06b43e6a1a041c296aa69c4e76869f6cf4cf3fbaff730646b9784dfd5f8ae823",
+      "bytes": 340439
+    },
+    {
+      "id": "alvaro-munoz-guillen-extremadura-pueden-grandes-proyectos-20260223184823-nt",
+      "url": "https://www.hoy.es/economia/alvaro-munoz-guillen-extremadura-pueden-grandes-proyectos-20260223184823-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/alvaro-munoz-guillen-extremadura-pueden-grandes-proyectos-20260223184823-nt.html",
+      "sha256": "7ddb1f8e60ff72a2167b69234e4e2e017ea1dc384048e8560f6e32a1dc306d25",
+      "bytes": 342644
+    },
+    {
+      "id": "dehesia-exito-cosmetica-econatural-extremena-nacio-necesidad-20260210101706-nt",
+      "url": "https://www.hoy.es/economia/dehesia-exito-cosmetica-econatural-extremena-nacio-necesidad-20260210101706-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/dehesia-exito-cosmetica-econatural-extremena-nacio-necesidad-20260210101706-nt.html",
+      "sha256": "58aaf7bd05a926cdbe6d4d1ead910d4073aac2db08b46bf0ea182f94b946f405",
+      "bytes": 338730
+    },
+    {
+      "id": "ignacio-garcia-hormiga-verde-demostramos-reciclaje-electronico-20260202151841-nt",
+      "url": "https://www.hoy.es/economia/ignacio-garcia-hormiga-verde-demostramos-reciclaje-electronico-20260202151841-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/ignacio-garcia-hormiga-verde-demostramos-reciclaje-electronico-20260202151841-nt.html",
+      "sha256": "e53d3771ecef89d0354d55dd656454f152e3427c3c3487133cb3141516fc8867",
+      "bytes": 342215
+    },
+    {
+      "id": "javier-oliva-chinata-emprender-extremadura-maraton-resistencia-20260126133346-nt",
+      "url": "https://www.hoy.es/economia/javier-oliva-chinata-emprender-extremadura-maraton-resistencia-20260126133346-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/javier-oliva-chinata-emprender-extremadura-maraton-resistencia-20260126133346-nt.html",
+      "sha256": "ad54d58ae77706feea40dbd602368e1de0f18f92a712465e32e84f87e85bb236",
+      "bytes": 341743
+    },
+    {
+      "id": "juan-manuel-fernandez-emprender-caceres-oportunidad-ano-20260112145550-nt",
+      "url": "https://www.hoy.es/extremadura/juan-manuel-fernandez-emprender-caceres-oportunidad-ano-20260112145550-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/juan-manuel-fernandez-emprender-caceres-oportunidad-ano-20260112145550-nt.html",
+      "sha256": "97904b496063758206180f617648d861f3a18599403215ea895bf2abf462e557",
+      "bytes": 340439
+    },
+    {
+      "id": "jose-manuel-munoz-convencido-futuro-extremadura-terreno-20251209133257-nt",
+      "url": "https://www.hoy.es/extremadura/jose-manuel-munoz-convencido-futuro-extremadura-terreno-20251209133257-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/jose-manuel-munoz-convencido-futuro-extremadura-terreno-20251209133257-nt.html",
+      "sha256": "3fa991a332febbc4de6e9ae83dfc399c2f793dfc6f024cf1abb3f52139e42d2e",
+      "bytes": 345329
+    },
+    {
+      "id": "jose-luis-huertas-fernandez-ceo-mobbeel-materia-20251202143430-nt",
+      "url": "https://www.hoy.es/economia/jose-luis-huertas-fernandez-ceo-mobbeel-materia-20251202143430-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/jose-luis-huertas-fernandez-ceo-mobbeel-materia-20251202143430-nt.html",
+      "sha256": "c2cc8ef38ebead4b0b53ca11350fb3452572f48c790cacf0c20b05a90270d4bc",
+      "bytes": 341783
+    },
+    {
+      "id": "decian-quitasemos-almendralejo-tarjetas-visita-hoy-industria-20251124170703-nt",
+      "url": "https://www.hoy.es/economia/decian-quitasemos-almendralejo-tarjetas-visita-hoy-industria-20251124170703-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/decian-quitasemos-almendralejo-tarjetas-visita-hoy-industria-20251124170703-nt.html",
+      "sha256": "d626a060136cc12df1db1e28ddf97acab69adb93161ee4a028d0da3c9b65335f",
+      "bytes": 343820
+    },
+    {
+      "id": "javier-jimenez-presidente-aje-extremadura-extremadura-solo-20251118201101-nt",
+      "url": "https://www.hoy.es/economia/javier-jimenez-presidente-aje-extremadura-extremadura-solo-20251118201101-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/javier-jimenez-presidente-aje-extremadura-extremadura-solo-20251118201101-nt.html",
+      "sha256": "0a69eb412bb5b4d1863f1717d136c6a0b5da7b8652957d7f47f772bc2b74cd17",
+      "bytes": 348337
+    },
+    {
+      "id": "daniel-moran-extremadura-potencial-alucinante-creernoslo-profesionales-20251111150418-nt",
+      "url": "https://www.hoy.es/economia/daniel-moran-extremadura-potencial-alucinante-creernoslo-profesionales-20251111150418-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/daniel-moran-extremadura-potencial-alucinante-creernoslo-profesionales-20251111150418-nt.html",
+      "sha256": "892425bb86fe2b48706392cf7574c754e2ec9340ced6fc71adfb74817a775a32",
+      "bytes": 347775
+    },
+    {
+      "id": "patricia-mora-extremadura-poca-comprension-empresario-genera-20251110144242-nt",
+      "url": "https://www.hoy.es/economia/patricia-mora-extremadura-poca-comprension-empresario-genera-20251110144242-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/patricia-mora-extremadura-poca-comprension-empresario-genera-20251110144242-nt.html",
+      "sha256": "6a71b919c72a700625d0e9fda89e0ce88e3070b3321c0db66e1fd50f058699f0",
+      "bytes": 347979
+    },
+    {
+      "id": "alfonso-vallejo-cofundador-cerex-empezamos-euros-c15-20251104100440-nt",
+      "url": "https://www.hoy.es/economia/alfonso-vallejo-cofundador-cerex-empezamos-euros-c15-20251104100440-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/alfonso-vallejo-cofundador-cerex-empezamos-euros-c15-20251104100440-nt.html",
+      "sha256": "aa3b20d1326847aea87b877ceefe109e13c29ecac9506d1795968da90b8a34d1",
+      "bytes": 348303
+    },
+    {
+      "id": "david-martin-ceo-escape-room-badajoz-tras-20251021140526-nt",
+      "url": "https://www.hoy.es/economia/david-martin-ceo-escape-room-badajoz-tras-20251021140526-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/david-martin-ceo-escape-room-badajoz-tras-20251021140526-nt.html",
+      "sha256": "1a6331fc267e39bf04f33d7160df77ef800e18996044bae27fcbaa47a99c7892",
+      "bytes": 344018
+    },
+    {
+      "id": "diego-hernandez-alquilar-gruas-trabajar-juego-tronos-20251007143549-nt",
+      "url": "https://www.hoy.es/economia/diego-hernandez-alquilar-gruas-trabajar-juego-tronos-20251007143549-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/diego-hernandez-alquilar-gruas-trabajar-juego-tronos-20251007143549-nt.html",
+      "sha256": "f9dad231f10220d30bc3c912cc46e4258682c8363905893cedf32adf7450dd8a",
+      "bytes": 351221
+    },
+    {
+      "id": "michel-romero-cocreador-extremadura-motorfest-funcionan-hacemos-20250929154111-nt",
+      "url": "https://www.hoy.es/economia/michel-romero-cocreador-extremadura-motorfest-funcionan-hacemos-20250929154111-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/michel-romero-cocreador-extremadura-motorfest-funcionan-hacemos-20250929154111-nt.html",
+      "sha256": "ebd52ed461aa5a5e821057a7ed90190c01f6f4763eb8ca67b11dba3d1e9f32ae",
+      "bytes": 346087
+    },
+    {
+      "id": "alvaro-indias-salguero-ingeniero-prefirio-taller-miedo-20250923155240-nt",
+      "url": "https://www.hoy.es/economia/alvaro-indias-salguero-ingeniero-prefirio-taller-miedo-20250923155240-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/alvaro-indias-salguero-ingeniero-prefirio-taller-miedo-20250923155240-nt.html",
+      "sha256": "39c5310e0a4dd70a7eb4ccd44763679abf7410f81348f10750e2ecc0db0e4471",
+      "bytes": 343525
+    },
+    {
+      "id": "jose-luis-llerena-emprendimiento-clave-retener-talento-20250916120750-nt",
+      "url": "https://www.hoy.es/economia/jose-luis-llerena-emprendimiento-clave-retener-talento-20250916120750-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/jose-luis-llerena-emprendimiento-clave-retener-talento-20250916120750-nt.html",
+      "sha256": "351159295b1ba9f1496b250ba06fb6c5593ad903c0a9481aff06ec6cbe63587a",
+      "bytes": 340205
+    },
+    {
+      "id": "monica-tierno-extremadura-tierra-oportunidades-futuro-emprender-20250916153323-nt",
+      "url": "https://www.hoy.es/economia/monica-tierno-extremadura-tierra-oportunidades-futuro-emprender-20250916153323-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/monica-tierno-extremadura-tierra-oportunidades-futuro-emprender-20250916153323-nt.html",
+      "sha256": "732b8e698f35ee0e7694a0f4a6bcd02d87dae9e0afc9b08e0087753540760d5f",
+      "bytes": 340375
+    },
+    {
+      "id": "eugenio-panticontigo-ingeniero-panadero-emprensa-extremadura-futuro-20250602112338-nt",
+      "url": "https://www.hoy.es/economia/eugenio-panticontigo-ingeniero-panadero-emprensa-extremadura-futuro-20250602112338-nt.html",
+      "file": "src/data/raw/hoy/2026-11-23/articulos/eugenio-panticontigo-ingeniero-panadero-emprensa-extremadura-futuro-20250602112338-nt.html",
+      "sha256": "b464313de0fac56acbc63d92e0de573ea4376f7f191999725234cc883eda21e5",
+      "bytes": 343043
+    }
+  ]
+}

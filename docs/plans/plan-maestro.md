@@ -1,9 +1,9 @@
 # Plan maestro — Extremadura es Futuro HOY
 
-**Versión:** 1.2 · 19 de noviembre de 2026
-**Estado:** producto, diseño y despliegue confirmados; esqueleto funcional construido y pendiente de revisión
+**Versión:** 1.3 · 26 de noviembre de 2026
+**Estado:** revisado. El sitio se redujo a cuatro secciones (Entrevistas, Encuentros, Vídeos y Ediciones), solo hay dos tipos de pieza (entrevista y encuentro), Instagram y TikTok quedaron fuera del alcance y el gestor de paquetes pasó de pnpm a npm. Este documento conserva el plan original; donde diga lo contrario, manda la versión 1.3 y `AGENTS.md`.
 
-> **Implementación:** portada, noticias (199 piezas), entrevistas (53), encuentros (94 piezas + 7 eventos), Instagram (243 publicaciones), YouTube (133 vídeos), TikTok (72 vídeos), búsqueda, 183 fichas de archivo y páginas legales. Datos reales de HOY y del WordPress original. Build verificado y workflow diario a la 01:00.
+> **Implementación actual:** portada, entrevistas (94), encuentros (127 piezas + 99 registros de catálogo), vídeos (133), ediciones (archivo completo de 221 piezas), búsqueda y 183 fichas de archivo. Datos reales de HOY y del WordPress original. Build verificado y workflow diario a la 01:00.
 **Objetivo:** sustituir el WordPress actual de `hoyextremaduraesfuturo.es` por un sitio editorial y social, estático, rápido, accesible y pensado para SEO, que reutilice el contenido de HOY y las redes del proyecto sin canibalizar al diario.
 
 **Decisiones ya cerradas:**
@@ -271,7 +271,7 @@ En móvil: cabecera compacta + botón de menú + pestañas desplazables. Sin bar
 | Scraping | Cheerio + `fast-xml-parser` | HOY y RSS de YouTube |
 | Tests | Vitest + Playwright | Adaptadores y flujos críticos |
 | Lint/format | ESLint + Prettier | Consistencia |
-| Package manager | pnpm | Build reproducible |
+| Package manager | npm | Build reproducible |
 | Automatización | GitHub Actions | Sync, build, test y deploy |
 
 ### 4.3 Arquitectura
@@ -284,7 +284,7 @@ En móvil: cabecera compacta + botón de menú + pestañas desplazables. Sin bar
                                 │
                     ┌───────────▼───────────┐
                     │  GitHub Actions       │
-                    │  Node/TS + pnpm       │
+                    │  Node/TS + npm        │
                     │  sync → validate →    │
                     │  build → test → deploy│
                     └───────────┬───────────┘
@@ -438,7 +438,7 @@ on:
       - "public/**"
       - "scripts/**"
       - "package.json"
-      - "pnpm-lock.yaml"
+      - "package-lock.json"
 
 concurrency:
   group: site-build
@@ -450,17 +450,16 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: pnpm
+          cache: npm
 
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm sync
-      - run: pnpm validate
-      - run: pnpm build
-      - run: pnpm test
+      - run: npm install --frozen-lockfile
+      - run: npm run sync
+      - run: npm run validate
+      - run: npm run build
+      - run: npm test
 
       - name: Deploy a IONOS
         uses: SamKirkland/FTP-Deploy-Action@v4
@@ -1145,10 +1144,10 @@ https://www.youtube.com/feeds/videos.xml?channel_id=UC1I4SH_7zLg7ILl7Ens1rsA
 
 | Fuente | Frecuencia | Cómo |
 |---|---|---|
-| HOY temática + autor | Cada build diario | `pnpm sync` |
-| YouTube RSS | Cada build | `pnpm sync:youtube` |
+| HOY temática + autor | Cada build diario | `npm run sync` |
+| YouTube RSS | Cada build | `npm run sync:youtube` |
 | Instagram / TikTok | Manual | Commit de MDX |
-| Búsqueda Pagefind | Cada build | `pnpm build` |
+| Búsqueda Pagefind | Cada build | `npm run build` |
 | Deploy | Cada build correcto | FTP/SFTP |
 
 - Un solo workflow, con pasos separados.
@@ -1227,7 +1226,7 @@ Medidas:
 - CSP con nonces o hashes; `frame-src` limitado a `youtube-nocookie.com`, `instagram.com`, `tiktok.com`.
 - HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy` en `.htaccess`.
 - Formulario de contacto con honeypot, rate limit y validación.
-- Dependencias auditadas (`pnpm audit`) en CI.
+- Dependencias auditadas (`npm audit`) en CI.
 - Backups: GitHub + backup semanal de `public_html`.
 - Monitorización: uptime, errores de build, fallos de sync.
 

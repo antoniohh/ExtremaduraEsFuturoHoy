@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Juan José López Vivas, administrador único de Iberqués Extremadura",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/836512301?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Juan José López Vivas, administrador único de Iberqués Extremadura\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 335,
+  "description": "«Hay que darle valor a lo que tenemos»",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1684460626-da8af26084c35ccdf9b5f0eb76a14a47f7974859e80eac105559b100988ed153-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1684460626-da8af26084c35ccdf9b5f0eb76a14a47f7974859e80eac105559b100988ed153-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2023-06-15 07:53:57",
+  "video_id": 836512301,
+  "uri": "/videos/836512301"
+}

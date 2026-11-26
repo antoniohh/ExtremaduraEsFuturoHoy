@@ -1,0 +1,23 @@
+{
+  "type": "video",
+  "version": "1.0",
+  "provider_name": "Vimeo",
+  "provider_url": "https://vimeo.com/",
+  "title": "Eduardo José Fernández, director general de Apis y Fruco",
+  "author_name": "user5582238",
+  "author_url": "https://vimeo.com/user113716661",
+  "is_plus": "0",
+  "account_type": "live_premium",
+  "html": "<iframe src=\"https://player.vimeo.com/video/932146283?app_id=122963\" width=\"426\" height=\"240\" frameborder=\"0\" allow=\"autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" title=\"Eduardo José Fernández, director general de Apis y Fruco\"></iframe>",
+  "width": 426,
+  "height": 240,
+  "duration": 317,
+  "description": "«Nos hemos adaptado al consumidor europeo»",
+  "thumbnail_url": "https://i.vimeocdn.com/video/1829724013-96dcf991596bc4b58cd7f345d937fad6fea2a7f436f4a763df8ba5ed64312bd4-d_295x166?region=us",
+  "thumbnail_width": 295,
+  "thumbnail_height": 166,
+  "thumbnail_url_with_play_button": "https://i.vimeocdn.com/filter/overlay?src0=https%3A%2F%2Fi.vimeocdn.com%2Fvideo%2F1829724013-96dcf991596bc4b58cd7f345d937fad6fea2a7f436f4a763df8ba5ed64312bd4-d_295x166%3Fregion%3Dus&src1=http%3A%2F%2Ff.vimeocdn.com%2Fp%2Fimages%2Fcrawler_play.png",
+  "upload_date": "2024-04-08 12:53:44",
+  "video_id": 932146283,
+  "uri": "/videos/932146283"
+}

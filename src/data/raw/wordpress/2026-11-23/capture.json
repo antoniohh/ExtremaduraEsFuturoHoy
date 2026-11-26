@@ -1,0 +1,1905 @@
+{
+  "generatedAt": "2026-11-22T23:50:58.425Z",
+  "source": "https://www.hoyextremaduraesfuturo.es",
+  "counts": {
+    "posts": 183,
+    "pages": 8,
+    "media": 185,
+    "categories": 2,
+    "users": 2
+  },
+  "files": 210,
+  "bytes": 65366018,
+  "captures": [
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/categories?per_page=100&page=1&_fields=id,name,slug,count",
+      "status": 200,
+      "bytes": 171,
+      "sha256": "5a9c144db7726d33a944b8b0d1f9a348310a8e42c24ea29370b5037858577cd1",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.365Z",
+      "file": "src/data/raw/wordpress/2026-11-23/categories-page-1.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/categories?per_page=100&page=2&_fields=id,name,slug,count",
+      "status": 200,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.366Z",
+      "file": "src/data/raw/wordpress/2026-11-23/categories-page-2.json"
+    },
+    {
+      "url": "",
+      "status": 200,
+      "bytes": 171,
+      "sha256": "5a9c144db7726d33a944b8b0d1f9a348310a8e42c24ea29370b5037858577cd1",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.366Z",
+      "file": "src/data/raw/wordpress/2026-11-23/categories.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/ediciones-anteriores/",
+      "status": 200,
+      "bytes": 301565,
+      "sha256": "c2fb219162c01860a12ed38b1be6c32ad8c125a7f42bb055fdb25145356c1173",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.366Z",
+      "file": "src/data/raw/wordpress/2026-11-23/ediciones-anteriores.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/",
+      "status": 200,
+      "bytes": 465122,
+      "sha256": "c4729e7f264633591c4757d883cb7a0868f942f20354cc76571ed2a7f76b65b5",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.366Z",
+      "file": "src/data/raw/wordpress/2026-11-23/home.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/11/174466382-624x415-1.jpg",
+      "status": 200,
+      "bytes": 62924,
+      "sha256": "7922235f0304fc111ad2e279acfdd5a3b1ad0cc19dc6f0966a1fb907f657e751",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.366Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1002.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/11/dibujo_entrada_blog_EEF_Mesa-de-trabajo-1-copia.jpg",
+      "status": 200,
+      "bytes": 423668,
+      "sha256": "0c628ab4778d1df151bfcb753f4c3d663208c699a297973894ff9647e04dfc38",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.367Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1047.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/11/pedro-fdez-dibujo.png",
+      "status": 200,
+      "bytes": 57011,
+      "sha256": "85b4edf7483b396e33d1a0992a6f56e0aa1bdeb152472775ad9210005b810a47",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.367Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1056.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/thumbnail_756687ba-1b74-4768-b185-207f76cee24f.jpg",
+      "status": 200,
+      "bytes": 142833,
+      "sha256": "a02d312d8b5dbe472eb79d567a8a9cda01b677e89057e483eaf0fd5d850bf5cc",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.367Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1080.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/Ganadora-Sexta-Edicioen-GIRA-Mujeres-Coca-Cola-Sonia-Ramos-Badajoz.docx",
+      "status": 200,
+      "bytes": 203495,
+      "sha256": "390492a81e5080f2a943fa357de54cc5dbde7cac618ac5062d577ea38e7f6e8f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.367Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1083.docx"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/Fermentatus-scaled.jpeg",
+      "status": 200,
+      "bytes": 330715,
+      "sha256": "10bead7feb6f4ca2d93b01ebd4e2e3b9056a647de957336cd4e082daa6021800",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.367Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1085.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/PREMIO-scaled.jpg",
+      "status": 200,
+      "bytes": 328715,
+      "sha256": "bda5216be7ec285139762ab18a02f3e3cae50fc489d11051a3b31b89ea7e4d93",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1093.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/HF1R4921.jpg",
+      "status": 200,
+      "bytes": 194501,
+      "sha256": "849e264953584cac7873c407355660884acbaaae9509173ab40e0e06dbcbbf4f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1097.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/175224090-624x468-1.jpg",
+      "status": 200,
+      "bytes": 52709,
+      "sha256": "2af457af40d1c4303d4b24718329d07613cac6482329bede78a70b747228c3a9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1100.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/175425541-624x415-1.jpg",
+      "status": 200,
+      "bytes": 46083,
+      "sha256": "22df22fee7b5cd405ddfbf978ed53755cba19aaec50f48520b31768935ffdcce",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1103.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/12/belen-talavera-dibujo.png",
+      "status": 200,
+      "bytes": 63698,
+      "sha256": "44e6a6cc82518c5290d97dac17ae1f7133365e7ed250be64c796de3fa10961f2",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1117.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/01/milan.jpg",
+      "status": 200,
+      "bytes": 216295,
+      "sha256": "005009ca670314cd0223a41a369891a2fd87b254c436b60898a877c4db1248f9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1129.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/01/montessori.jpg",
+      "status": 200,
+      "bytes": 58514,
+      "sha256": "1a6a0729b8cc808c65f9c6b7ba1f5758245270ec23898b813cb764245b5bf58e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1140.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/01/Cartel-Becas-Extremadura-es-futuro-Empresas-2023-731x1024-1.jpg",
+      "status": 200,
+      "bytes": 143042,
+      "sha256": "0c22180b386e447add5a021cb516e0d3fb7fe9a263181c01cb5c22ed846547dd",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1149.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/01/sanchez-gordo-dibujo.png",
+      "status": 200,
+      "bytes": 54576,
+      "sha256": "45f253b0f1dcd18dd444930c1d0d37f5c53c8204ddf10413f3438df12c084604",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.368Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1156.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/01/alicia-glez-dibujo.png",
+      "status": 200,
+      "bytes": 63746,
+      "sha256": "0700dbf4f9fcebe32ac617051ad6879b9ad3c65d27df6a1ea775ffb00aec75de",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.369Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1168.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/02/manuel-diaz-dibujo.png",
+      "status": 200,
+      "bytes": 61921,
+      "sha256": "77d1dec59759d7d01a7d6d0999c42450a3d09732c465d1a396a1305559a8d3c4",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.369Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1178.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/02/soledad-benito.jpg",
+      "status": 200,
+      "bytes": 220662,
+      "sha256": "61dd65c2a6cbc77cfdd2ea3ebb9909e373e5593352bcc2c4c91e21e8348b13d4",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.369Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1194.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/02/soledad-benito-dibujo.png",
+      "status": 200,
+      "bytes": 65276,
+      "sha256": "36365940cc276fbb49fa9a6e33e22f60c7d653d6e960752ab56670e43bc062e1",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.369Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1203.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/03/fernando-angulo-dibujo.png",
+      "status": 200,
+      "bytes": 52605,
+      "sha256": "69b980ad224602625cd13315c1b5bdced489a56fb768d1b31100d6881612f7b0",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.369Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1217.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/03/eduardo-chacon.jpg",
+      "status": 200,
+      "bytes": 245372,
+      "sha256": "4500830b3b67d8b6c2a98e5b0b2ebe985d4c0a1201cf3127cde9e98a351e9489",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.369Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1223.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/03/Foto-1-scaled.jpg",
+      "status": 200,
+      "bytes": 365249,
+      "sha256": "ea3863dd9908395e9aba2913da1076c16babd045ca220c217e9a4031a54f2f6b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.369Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1230.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/03/laal.png",
+      "status": 200,
+      "bytes": 579001,
+      "sha256": "24625f446eea8823f9c3ea6834dd8d9efa597b13aef4d92d4a78bcd509fd797e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.370Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1237.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/03/cecilia-navarro-abelina-coleccion-joven-disenadora-ied-madrid-premio-mejor-coleccion-2022-21.jpg",
+      "status": 200,
+      "bytes": 236028,
+      "sha256": "e3a5535197a8a1ecc5075effbb8a997835747057a156156670f1af1db4a793c8",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.370Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1240.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/03/mercedes-rico-dibujo.png",
+      "status": 200,
+      "bytes": 72232,
+      "sha256": "23588bdb9ab7331220581b3b202d0c8da135c5819b55f4f8ca5f2a502bdf7575",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.370Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1257.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/04/rafael-roman-dibujo.png",
+      "status": 200,
+      "bytes": 50798,
+      "sha256": "a46adc29167a61a360d0fd32bec29ea5012c4b16e66e1a5276d759114143714e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.370Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1266.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/1111.jpg",
+      "status": 200,
+      "bytes": 62071,
+      "sha256": "6caed1338c436a0d85038fc349ad89e20b9ca467d7855145114e365925cc6c72",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.370Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1290.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/2222.jpg",
+      "status": 200,
+      "bytes": 99801,
+      "sha256": "599e70f5b1afb7b912f291bbb5f9587cb46db2890a73baabec96206820db958a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.371Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1293.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/33.jpg",
+      "status": 200,
+      "bytes": 287081,
+      "sha256": "c3a79c5e485532ac9d86b2e02e6f0bd3db45783804a730d8a8b2fa00cd13d915",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.371Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1296.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/44444.jpg",
+      "status": 200,
+      "bytes": 267286,
+      "sha256": "75e8340b205d9dc888d7e2fd3b9d96cdd407e0c478be70545b6f8fdb16ab5569",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.371Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1299.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/6666.jpg",
+      "status": 200,
+      "bytes": 137794,
+      "sha256": "c3ecfb8d287e6ac7f2d16a14a43345416843c3a60b05871c869fed8300db599f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.371Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1300.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/555.jpg",
+      "status": 200,
+      "bytes": 38227,
+      "sha256": "789ac8e37b0f76d3e767ef29616fb5c621725385b31e4afe348ed7dab7b2b6af",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.371Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1303.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/victor-garcia.jpg",
+      "status": 200,
+      "bytes": 273557,
+      "sha256": "615c7b449136a4e8fb7f4f9682ed4d1eb007cd0caaba4509b55320d06d3f1d0a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.371Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1317.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/Beatriz-y-Juan-Ramon-fundadores-de-Lambala-scaled.jpg",
+      "status": 200,
+      "bytes": 729466,
+      "sha256": "f8dd78596dcae8b308c7f0b8b9fee9139846ebb30d0b9389254ef8b6489e8da3",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.372Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1330.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/345588120_215315327906156_5845626513039137722_n.jpg",
+      "status": 200,
+      "bytes": 501823,
+      "sha256": "b48e56ad22c9678ae5838ba387d3476dc67510c229e50a3410c9685c4919dd6b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.372Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1332.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/victor-garcia-dibujo.png",
+      "status": 200,
+      "bytes": 62248,
+      "sha256": "8d894adc477dc4782a8df7058d13f3939b67abe1fd8e23ae26d09393213f5658",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.372Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1344.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/05/marta-sanchez-dibujo.png",
+      "status": 200,
+      "bytes": 88064,
+      "sha256": "b4f3ffd8757d9621cb235e15e8d791897ceb1f04b9f92f3836b29158ae5ec38e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.372Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1352.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/06/jmanuel-martinez-dibujo.png",
+      "status": 200,
+      "bytes": 54065,
+      "sha256": "17af7a2cde5e7587e939e4b84df0e230bd98eda87908083c9e3a3510c62ff6de",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.373Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1393.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/07/HF1NEAG1.jpg",
+      "status": 200,
+      "bytes": 235094,
+      "sha256": "6c032cf31c574936ea4d0a19001fb41b673e4c7a6548e6ee4400d3bfebc0b7e6",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.373Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1400.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/07/HF1SKB11-scaled.jpg",
+      "status": 200,
+      "bytes": 610386,
+      "sha256": "a40d2b7cbeea5668162c81a3e07a5b7e8fcd6db8e746f908b8f43de78395f32f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.373Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1403.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/07/GF69DT41-scaled.jpg",
+      "status": 200,
+      "bytes": 481652,
+      "sha256": "887a78b24e5905ebef6346bcd1d03fa6c5ef71643255b249b4c3e040dacf030e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.373Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1406.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/07/enjoyersbrandproduct.jpeg",
+      "status": 200,
+      "bytes": 388388,
+      "sha256": "ea29be87f9ee5baf252a822ee8b539db9041d7741f8f61a4486f21433d6e96a6",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.374Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1409.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/08/WhatsApp-Image-2023-07-21-at-12.59.21.jpeg",
+      "status": 200,
+      "bytes": 182002,
+      "sha256": "47926f640650aa7a9d9cbf2fb5baf2b681633ebe69ff8fe589e5285d104e19b6",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.374Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1413.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/08/1466948259-kS4D-.jpg",
+      "status": 200,
+      "bytes": 53769,
+      "sha256": "18a02cd7aebb72d198eacef0c30c68b41a019dda77b44aa89e8beb9e37870e59",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.374Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1416.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/08/1466392312-kMRC-U20033484.jpg",
+      "status": 200,
+      "bytes": 62747,
+      "sha256": "7eb5db4000a3659ae0454f1e0d0e10cd83c4fad6c8c06ebe3d187c4938b46614",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.374Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1419.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/08/PLASENCIA_ESCUELA-DE-MICRONEGOCIOS-scaled.jpg",
+      "status": 200,
+      "bytes": 347021,
+      "sha256": "a50e0d3286fcdf26f75e70882f7627fad0b88d37009156f7b930c63e5d1ef1dc",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.374Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1423.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/09/alejandro-palomo-dibujo.png",
+      "status": 200,
+      "bytes": 57823,
+      "sha256": "ece28edb988dcc767e7b0c7eca40f33c8ffb882b46d4e8e825537205743a9a3c",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.375Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1434.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/09/rafael-corzo-1.jpg",
+      "status": 200,
+      "bytes": 326910,
+      "sha256": "aeb50a7ce8af5ad9bd9eefad26a973ceaa2c50d41b72176050e0ef803872e74a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.375Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1454.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/09/rafael-corzo-dibujo.png",
+      "status": 200,
+      "bytes": 55007,
+      "sha256": "2c2edafeb622efae523ceaef9d3e7f7110854c0315e5a99e07ff0cf25dd35f1a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.375Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1457.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/09/gema-correa-dibujo.png",
+      "status": 200,
+      "bytes": 102838,
+      "sha256": "713ff30f9fbc3d8446a6668a0c959fd004cc6551aa7608392a4f4386b73fb4b2",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.375Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1458.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/10/nuria-morales-dibujo.png",
+      "status": 200,
+      "bytes": 94345,
+      "sha256": "d1884df4f1f7294c34001f8c0d37f218c93e4b3374652493f34bf0a5167ad534",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.375Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1481.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/10/lucia-de-maria-dibujo.png",
+      "status": 200,
+      "bytes": 91666,
+      "sha256": "b4231c3ed06953e03fd674702191a32dc633f8ad9dff77a0c16149c8686e93f3",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.376Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1485.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/10/juan-carlos-navia-dibujo.png",
+      "status": 200,
+      "bytes": 58584,
+      "sha256": "b1679564e9828fb3abcecd885ca044c2b6e57afe4aab4448fb5284eab79a2039",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.376Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1493.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/news-1.jpg",
+      "status": 200,
+      "bytes": 415373,
+      "sha256": "2ed862608d2672a8a6335b599403a88644d06b7a658e9bb6c7e94d61f43ca824",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.376Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/151.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/news-2.jpg",
+      "status": 200,
+      "bytes": 148507,
+      "sha256": "54eb366631ebb99d77d454f38d9f971cc7720c7c341177e99e6aae1a6ec387d0",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.376Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/155.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/11/manu-parra-dibujo.png",
+      "status": 200,
+      "bytes": 64509,
+      "sha256": "4d7f1ccd945dbc2659addc3b97a0744f43fb83af50581e7d7ed54280d773cd9e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.376Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1551.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/11/antonio-rojas-dibujo.png",
+      "status": 200,
+      "bytes": 71009,
+      "sha256": "82fd184f1d244f923ce42374b2772a4e1b6d6d7c9a1d4b341989ddb517cf811e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.376Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1567.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/12/exf.webp",
+      "status": 200,
+      "bytes": 39776,
+      "sha256": "0da3170dfd0020e35496ed60a3ff34a9f100fe19eebb1e9b7be94deea6efc26d",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.377Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1605.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/12/fut.jpg.jpg",
+      "status": 200,
+      "bytes": 70886,
+      "sha256": "4efcf0a54d7987788f24982d9dd88fe4efd6822fbf10762fa5a436a7b37665c2",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.377Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1608.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/12/malp.webp",
+      "status": 200,
+      "bytes": 46826,
+      "sha256": "34042b53234505d483382a193d965933c9e81ef6478195fc5b10d8f84a0b1e58",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.377Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1612.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/12/carlos-ongallo.png",
+      "status": 200,
+      "bytes": 51915,
+      "sha256": "981e7c12bf8f82ace7d454f67b973ac09752b2b75c5d531817534b7953a05032",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.377Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1615.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2023/12/eduardo-jose-dibujo.png",
+      "status": 200,
+      "bytes": 61075,
+      "sha256": "e512dd61ac82b5424697cb35e60762f4d5b2fb0d214b729aa050e9bba9f56d4e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.377Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1626.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/02/mba.png",
+      "status": 200,
+      "bytes": 965455,
+      "sha256": "f14759c7987e59589e4999cd61eb90f8108df0c074d3f453b79038c2944efdc9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1676.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/02/marta-fallola-dibujo.png",
+      "status": 200,
+      "bytes": 63209,
+      "sha256": "88e3b6b50ef6a3dc622306418a7ef8c55a84eb635d50c50f523f18134c08679d",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1695.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/03/8m.webp",
+      "status": 200,
+      "bytes": 26586,
+      "sha256": "3b189ef2ffaf9564b9562a42b8060daba9ea02e547f4379362e78bbcdfa443dd",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1700.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/03/Samuel.webp",
+      "status": 200,
+      "bytes": 40672,
+      "sha256": "62584d0ce3b8785a674671b6c6ea7c00c5818c19d2eb065b5a51061cee70eb70",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1703.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/03/Jornada.webp",
+      "status": 200,
+      "bytes": 113702,
+      "sha256": "842dd2788a629f854f26c3a36bcd15578737d4d31a498317095cf402e6fc2167",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1706.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/03/herrea.jpg.webp",
+      "status": 200,
+      "bytes": 66254,
+      "sha256": "d5dcfba4b6e185f0d8f233dbcc164563117d2113749497b1efd2c35a9f6996d7",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1722.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/04/emp2.webp",
+      "status": 200,
+      "bytes": 23192,
+      "sha256": "286c7aefe6985da3709fc37a4ffd176d2e11617c28733e0ba791e1d254e34010",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1749.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/05/2-1024x908-1.jpg",
+      "status": 200,
+      "bytes": 142801,
+      "sha256": "f76e91378f62edf22d996161b513b3fb76b4a23d4ab4d762a853f2f5c7f93650",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.378Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1775.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/05/gema-delicado.png",
+      "status": 200,
+      "bytes": 76581,
+      "sha256": "63e5276827f9c9bf9f1da36dac3a31592efbcd2ddfc65c4c22138b378bd1e3d2",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.379Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1782.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/05/1480910335.jpg",
+      "status": 200,
+      "bytes": 2002555,
+      "sha256": "ece933f2fca7dc4b37b0a63ae6b9bfa8ad9e1214ebb6644beb934c88b0fbb553",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.380Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1785.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/05/rocio-blas-dibujo.png",
+      "status": 200,
+      "bytes": 73548,
+      "sha256": "ab8b3a9e9cc2452a0f440a52780b172754350d59e7945ce5128ea6d737241f43",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.381Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1814.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/06/teresa-fernandez-dibujo.png",
+      "status": 200,
+      "bytes": 81031,
+      "sha256": "ff2cb4088da480c79d799f31b1b59328fc316cf53214470688d05b4fea8c1b3a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.381Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1847.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/hd-encuentros.jpg",
+      "status": 200,
+      "bytes": 393846,
+      "sha256": "c87235127dee5dcb923701baec80029c094231d119fc229193fee935df2fe1c2",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.381Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/185.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/09/1469182018.jpg",
+      "status": 200,
+      "bytes": 2226032,
+      "sha256": "e4c781311ba7337327e18fa926badc967a46dbee9703f745b6127cfa1bb8bd89",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.383Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1852.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/10/195255100-1200x840-1.webp",
+      "status": 200,
+      "bytes": 123118,
+      "sha256": "226391ede7a0454f47765ca2e7b1a33ba6e3844940d28216f2a252bfdbba7a55",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.383Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1856.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/10/emprende.jpg.webp",
+      "status": 200,
+      "bytes": 29112,
+      "sha256": "e40d2b3f077a747724986b2fb5f9db3432590833137dbdd141119c44062a3344",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.383Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1859.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/10/samara-.webp",
+      "status": 200,
+      "bytes": 276250,
+      "sha256": "b9e1204348e7a58041c5bead7ebd8ba6102b457f859f67c2bf7747ca14f9a201",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.383Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1862.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/10/195266863-1200x840-1.webp",
+      "status": 200,
+      "bytes": 121082,
+      "sha256": "924b26467ec3a122d3a1d984ca1aea900ea2284cc29269dd03ce32874c1a4090",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.384Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1865.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/10/sexpe-.webp",
+      "status": 200,
+      "bytes": 90048,
+      "sha256": "429c08de944a1f93aacd51a7f4b6d5f6908f7bc7e4f2fee3604f3f448a4d73d1",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.384Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1868.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/10/mesa.webp",
+      "status": 200,
+      "bytes": 39432,
+      "sha256": "dda28d89cdb54df2d2bd0a452d5c9ca1f55b86ff7b99719639d822a9b7f78542",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.384Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1871.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/11/464749547_407946445704840_633802093723338186_n.jpg",
+      "status": 200,
+      "bytes": 3355,
+      "sha256": "5f671d7391c234f7cd50311a946390d7f8ef8f06534f2cbe0e995e5db94ce05b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.384Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1877.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/11/post-emprendeull-emprend-nacionales.jpg",
+      "status": 200,
+      "bytes": 202697,
+      "sha256": "9262074d99f1d9969339f48c2720a1a7ce549489c3c945d0bcab1062cdd0d473",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.384Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1883.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2024/12/extre.webp",
+      "status": 200,
+      "bytes": 262978,
+      "sha256": "3a30d18518669e40d5b7b1fc1cbfba2cf8b42f3e0a3b47da95c7d547aaee216d",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.384Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1899.webp"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2025/03/Laboratorios-2025-Post-FB-2.png",
+      "status": 200,
+      "bytes": 287183,
+      "sha256": "244fcc1174f423a54b61ce269fcda7b59bf9e60bd52254ae3e757d784f3b4c91",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.385Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1905.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2025/03/11H-ES-10-PT.png",
+      "status": 200,
+      "bytes": 10631290,
+      "sha256": "b1c73e98a0589f356f4e7f9b86c98566a58c078ff785fb6e581988eebac2b514",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.393Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1909.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2026/10/fundacion-mapfre.jpg",
+      "status": 200,
+      "bytes": 29500,
+      "sha256": "a34e36d3c3cdc38bfc1886b3e04a4961768ae51d3a0353d02c4f3bb1bf1d1e44",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1916.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2026/10/uni-extremadura.jpg",
+      "status": 200,
+      "bytes": 41778,
+      "sha256": "0bb4d510c109057676ffd4a4e71f47878e13cea24f3b7764a903e65d7c9fb725",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/1917.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/video-encuentro.jpg",
+      "status": 200,
+      "bytes": 246311,
+      "sha256": "1caa5e6888ef2ae8d496c2fa6ff952d94fc783c3bb47f2bbcc44e6892b89514c",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/225.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/hd-encuentros.png",
+      "status": 200,
+      "bytes": 64204,
+      "sha256": "71650a7f11cf30f111cdb181cff1710feb8f0ea5f979712459689524cd7139ce",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/235.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/consejo-social-logo.png",
+      "status": 200,
+      "bytes": 12045,
+      "sha256": "1508658a15c3a8b2091974cdab0e62b68ec2ee5fded04779f53587169340b554",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/248.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/fundacion-logo.png",
+      "status": 200,
+      "bytes": 12179,
+      "sha256": "30f5636aedaf37cc8874bb301fd4f0d0e0ff8cd968f6189a4d9a42b3b048002b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/249.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/hoy-logo.png",
+      "status": 200,
+      "bytes": 8002,
+      "sha256": "1d36e239f663254c2805550e92a659ac2af93b6dfb999293340e811cfda3c4ba",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/250.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/mapfre-logo.png",
+      "status": 200,
+      "bytes": 6508,
+      "sha256": "8cf3862ebde2843d47df4226b9390efedccd081e373130f35cae8adafe0e6e81",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/251.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/universidad-ext-logo.png",
+      "status": 200,
+      "bytes": 9921,
+      "sha256": "9b4e901341d3674c43a9da0e218b5d135dd6d0de2e4210574300015ba0270b47",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/252.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/logo-ext-futuro-light.png",
+      "status": 200,
+      "bytes": 21366,
+      "sha256": "7c4b0213ff3a9304f65afbe13bbeeb9feb766b87c9837f7313276f8bf47c59f2",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.394Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/34.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/HF1N3111-scaled.jpg",
+      "status": 200,
+      "bytes": 409066,
+      "sha256": "c101ef9fbcaae2dc963b420578fde885b982049201f600e8c90b24324ef0efb1",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.395Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/372.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/versat-scaled.jpg",
+      "status": 200,
+      "bytes": 266471,
+      "sha256": "df9ba41a3c69f72b2df665955c2b55384478b0debee71c49792333764121c1d7",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.395Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/384.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/circuko.jpg",
+      "status": 200,
+      "bytes": 45220,
+      "sha256": "dbdb99836959f8612a5351f5228c971cd2df14315c97f267681a8eecf3ea434c",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.395Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/386.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/junta-extremadura.jpg",
+      "status": 200,
+      "bytes": 22887,
+      "sha256": "ebecc7854f84626611aee54058cdb611c420d3c170d8a93c038e4878b97b7e43",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.395Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/412.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/creex.jpg",
+      "status": 200,
+      "bytes": 22823,
+      "sha256": "150bae6466b55322ae104c4aadbc460b6d45959e1b3613521982a1096587829a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.395Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/413.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/universidad-extremadura-horizontal.jpg",
+      "status": 200,
+      "bytes": 17716,
+      "sha256": "8f64f97aa2fff830f2064e02f46401c573fb5f514377ce63f1df772540152073",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.395Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/414.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/mt-sample-background.jpg",
+      "status": 200,
+      "bytes": 217593,
+      "sha256": "950f036c961817afda2e2171be2d3c3e24fc24745914f2ee8d6f10a23ddea30e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.395Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/420.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/hd-encuentros-email.jpg",
+      "status": 200,
+      "bytes": 111970,
+      "sha256": "c810d1f188c63d7d9b20daa4202012f7c0db20b62ee0a2108a46be07a742877c",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.397Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/433.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/hd-news-email.jpg",
+      "status": 200,
+      "bytes": 77880,
+      "sha256": "4cd75231e6e9a3ca2eaab6f28c934f07efa0de2a6abffd71673b7b26303d3f42",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.397Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/434.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/12/favicon.png",
+      "status": 200,
+      "bytes": 515,
+      "sha256": "a6d47f9dcaf8ac53b2e9cfbace12a7f8d3ef5266a4586cf52bc2254b7589d7e4",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.397Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/445.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/esperanto.jpg",
+      "status": 200,
+      "bytes": 19566,
+      "sha256": "3cdbb882eedbe6a609f8c8e68ffe9f959703680c1c6698752f9d3dd5646d8bb5",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.397Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/449.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/Sin-titulo.png",
+      "status": 200,
+      "bytes": 140254,
+      "sha256": "9cff06349098f902438fc82418f08580c44e5b5e9f2924f14187ec339d59f1e9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.397Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/452.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/HF1JNTE1-scaled.jpg",
+      "status": 200,
+      "bytes": 681831,
+      "sha256": "85cd7fcf16461ac49bd3875f59660aff95eda51be3cca1067a7243a0053942e4",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.398Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/455.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/HF1MF7I1-scaled.jpg",
+      "status": 200,
+      "bytes": 394148,
+      "sha256": "1d94955f89015e30b80cab9e8f200afb1ef86b50865d6b365cab8a2416775abf",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.398Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/460.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/IMAGEN-10-FORMAS.jpg",
+      "status": 200,
+      "bytes": 46256,
+      "sha256": "058831967181a4182141e9f0d52cefe6eb29ec3f2c493368fbf8ed4f6814574a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.398Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/503.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/Mirian-Chaves-en-el-centro-recibiendo-el-premio-al-Mejor-Restaurante-de-comida-Rapida-a-nivel-nacional-en-el-2019.jpg",
+      "status": 200,
+      "bytes": 127140,
+      "sha256": "b79499342ebf2df236c318219d206c0828c52f2d701e7ce909989cd11b31b73e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.400Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/512.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/GF5HF8M1-scaled.jpg",
+      "status": 200,
+      "bytes": 382832,
+      "sha256": "556199025691430898527be8ab99e82795367166ccb08e74c7d0c0d2c192a445",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.400Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/515.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/btn-encuentro-email.png",
+      "status": 200,
+      "bytes": 3922,
+      "sha256": "b9733392b5ec22e52f2cf9e411937e3f6a73c0703f6b32b350a6f3fe0da99d83",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.400Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/525.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/Sin-titulo-1.png",
+      "status": 200,
+      "bytes": 8080492,
+      "sha256": "6eea0aa4cf46cff628276f37936178fc2a15950a6868a9875f8bc1532e6e9e7a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.405Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/528.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/atanasio-naranjo-dibujo.jpg",
+      "status": 200,
+      "bytes": 67616,
+      "sha256": "091d3f510c003eb902eaf78efdff1c7314881953c32471cb85440532238bc83d",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.405Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/556.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/01/antonio_huertas-dibujo.jpg",
+      "status": 200,
+      "bytes": 84061,
+      "sha256": "60db210bf5214be7bbde48b454bb4216ae83f98166f5a1b29882a41bf2680d28",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.405Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/557.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/beatriz-macias.jpg",
+      "status": 200,
+      "bytes": 215901,
+      "sha256": "7d4b56a8149e284d7acda48b30c5e01fbdd28726faca044884c64526751a0def",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.405Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/561.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/WhatsApp-Image-2022-01-29-at-12.54.07.jpeg",
+      "status": 200,
+      "bytes": 185522,
+      "sha256": "822db8d6798a3bec88d9a73e717e2d5ffbe3a15f492adf4c825768a1ae8b109b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.405Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/567.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/WhatsApp-Image-2022-01-29-at-12.50.42-1.jpeg",
+      "status": 200,
+      "bytes": 744520,
+      "sha256": "1c21783d0c2fea815f4833e42e5861689b6996bde5a52bd05fe31b611d87c5d8",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.406Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/569.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/WhatsApp-Image-2022-01-29-at-12.50.42.jpeg",
+      "status": 200,
+      "bytes": 568431,
+      "sha256": "933be8dd1f5eb70f0d4e80d1d185f8812c56c31977025c151a0d11ef8ff48ab9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.406Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/571.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/HF1PAVJ1.jpg",
+      "status": 200,
+      "bytes": 85438,
+      "sha256": "28a78c1b2fddc0ba01b45e5d6b80bb36870894c9c0c0738bc8d3da0df0e1a811",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.406Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/587.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/tatian.jpg",
+      "status": 200,
+      "bytes": 43680,
+      "sha256": "7be89f69af7c1ae81d6dd6fa04f293ebe3d7e617e095be444ea163c79d0a8b63",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.406Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/590.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/HF1PA301-scaled.jpg",
+      "status": 200,
+      "bytes": 847308,
+      "sha256": "3b2a402d554e64ae2ed9f8c55b85374e6ae967e8d44b3491b48c676d63c62f54",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.407Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/593.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/Impulsa2-Slider-1.jpg",
+      "status": 200,
+      "bytes": 133393,
+      "sha256": "3769b89673b6a74c5b667c2847599a7fab100eb843627e11cab7ea43547cc34a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.407Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/596.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/beatriz_macias-dibujo.png",
+      "status": 200,
+      "bytes": 54980,
+      "sha256": "82811931f83f1b3cc5136967d9aa24b405dbbbb94d50cf631420e730bef10c02",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.407Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/602.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/francisco-esparrago-dibujo.png",
+      "status": 200,
+      "bytes": 60897,
+      "sha256": "a8f1c28d88366ca745e3e451bdeafa20e9e5c1a34c6ca326a12dff45fbf6deea",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.407Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/622.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/GF4J75A1-scaled.jpg",
+      "status": 200,
+      "bytes": 596808,
+      "sha256": "7920c50cd88909931cec55e01ffa49a6912950a58f4967eca1a3d318419dee24",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.407Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/627.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/ganadera.jpg",
+      "status": 200,
+      "bytes": 49683,
+      "sha256": "5055997acd7f6783c92686bc8344c061f9241d0144b1c4210efa8981f7598ac5",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.407Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/630.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/carlos-arce-dibujo.jpg",
+      "status": 200,
+      "bytes": 37651,
+      "sha256": "bf7c6a3291147fda393ee041f92a224c6c5b1c8e791856c9512e7a1f22d43c3b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.408Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/643.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/HF1OU3R1-scaled.jpg",
+      "status": 200,
+      "bytes": 574249,
+      "sha256": "9ca81e1d48724ef5ee1a264b54d34c3a729b3a333f1ca486fc04bb8eb3a78362",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.408Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/651.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/02/justiniano-cortes-dibujo.jpg",
+      "status": 200,
+      "bytes": 38205,
+      "sha256": "492631949b6e9fc0a67faf3ebfe5ce50e440b61a586ecfc74365bf952d6c6b36",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.408Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/653.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/Sin-titulo.png",
+      "status": 200,
+      "bytes": 457249,
+      "sha256": "ce73bbcdebc89b481cd2010413f105f52694e6181e2077f63c7533add60814c4",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.408Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/663.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/IMG-20220105-WA0001.jpg",
+      "status": 200,
+      "bytes": 207249,
+      "sha256": "869c9c20551e43b487c4e946c3275812c1e3ea9f15e2cc55f6275efb7aa63d54",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.408Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/666.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/maribel-rguez-dibujo.png",
+      "status": 200,
+      "bytes": 76326,
+      "sha256": "f969542d30c4f2d82ea18795badabd9e89b8b772339056e31f9ea5552ae9fdc6",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.409Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/671.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/ef.jpg",
+      "status": 200,
+      "bytes": 62553,
+      "sha256": "0393a6cb26ea52c3fe7706e1abe64d18fe40c6a13eaa73ccf566f53cb02bcbcf",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.409Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/685.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/gallinas.png",
+      "status": 200,
+      "bytes": 367981,
+      "sha256": "6e5b0e62423aa6cb9e22b4d1bc2b32f1f2a6980a01159b1e8638ab8298a3ff56",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.409Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/688.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/eduardo-chacon-dibujo.png",
+      "status": 200,
+      "bytes": 51074,
+      "sha256": "03acc87856e11e9717f6883daeacd919792f34f1e65005f64fbd7b2467318dfd",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.409Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/691.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/pilar-acosta-dibujo.png",
+      "status": 200,
+      "bytes": 63619,
+      "sha256": "a75a3609fe394ac4e9a3c162c0f1b73ed45443fc606154468421510a8918cad5",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.409Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/702.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/IMG_20220321_111800-scaled.jpg",
+      "status": 200,
+      "bytes": 393909,
+      "sha256": "cef7a3f8454140bdb46862015d19101a0de46126dd5328258d32e3a263a0cc1a",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.409Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/707.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/IMG20211221110420-scaled.jpg",
+      "status": 200,
+      "bytes": 701198,
+      "sha256": "e9f1dbad2e736808c897b1d166b504276acd0b4c42b646be14ca10abf2f78d69",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.410Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/708.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/IMG20211130134341-scaled.jpg",
+      "status": 200,
+      "bytes": 368052,
+      "sha256": "bb5971a3c4e9a9f485f26875d5bd54d22b93862cd85112cd170f63ae5ea19e96",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.410Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/709.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/SESION-27_COLOR-00150-scaled.jpg",
+      "status": 200,
+      "bytes": 738921,
+      "sha256": "2da0d6399c48f7b1ec5c914e1b940a09dd772b4da23667af97fe46ea1f00be2d",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/710.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/puertas.jpg",
+      "status": 200,
+      "bytes": 425226,
+      "sha256": "90ac8a38385c36d9e01e62b4e443e03785a7418ed47d876aa5576691ea15f10b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/732.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/competiza.jpg",
+      "status": 200,
+      "bytes": 37635,
+      "sha256": "6d7099f95fc510af13b9c5b6c73950cb6542764bc1d476f9f4a85e560ed61706",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/735.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/Foro.jpg",
+      "status": 200,
+      "bytes": 76121,
+      "sha256": "fadf01523c85f927c06a23c382046a2e5b27b4c41989c9ce7c75278ad77a394f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/738.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/03/cristina-fabo-dibujo.png",
+      "status": 200,
+      "bytes": 86949,
+      "sha256": "135134996ce1ecc72ee1e2c180904598011525e3aceeba5c2b360b9deb0a3048",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/740.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/silvia-roman-dibujo.png",
+      "status": 200,
+      "bytes": 58801,
+      "sha256": "2b13da67788d23faf0cde9341666dc3ba15013c36a51470bfaca90854decf83d",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/753.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/GF5N7331-scaled.jpg",
+      "status": 200,
+      "bytes": 235130,
+      "sha256": "892fc874a735b2618b106003f004c6f12d0a1ff4ac00de16bdb45b73151fea62",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/759.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/poppex.jpg",
+      "status": 200,
+      "bytes": 37572,
+      "sha256": "4177d2a026255f22f4bd429e5da19efecffc6a5c43568ac94d52627759f1a540",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.411Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/762.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/IMG-20220412-WA0033.jpg",
+      "status": 200,
+      "bytes": 301479,
+      "sha256": "443fe175de0dcaed5c1028571e9c76334d03561083853cdb545c00e2ce06f9ef",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.412Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/765.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/DSC02778-scaled.jpg",
+      "status": 200,
+      "bytes": 334077,
+      "sha256": "b0ef88658d34b88f8d0f3d7194104ad47eed6099eb2d69da466899d8813b1087",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.412Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/766.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/IMG_20220417_133254-scaled.jpg",
+      "status": 200,
+      "bytes": 430530,
+      "sha256": "5c0fc7fff2b50016d9ccad68d53100b431184a3cd039e0ce8f5e809cfe8c7e8f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.412Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/767.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/fco-carrera-dibujo.png",
+      "status": 200,
+      "bytes": 63540,
+      "sha256": "907d0ad2debfed484d15e57477e422d50baaf3448c704dffc5253a94ed792b7e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.412Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/778.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2021/11/atanasio-naranjo.jpg",
+      "status": 200,
+      "bytes": 129860,
+      "sha256": "06e91437f40f7d1b24b100aa800b16d5dfbb43809bc0965c90e4ee501688862c",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.412Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/79.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/floriunb.png",
+      "status": 200,
+      "bytes": 538410,
+      "sha256": "96773fa247d7428d66645ff930ba1e77e6e9c3cda03570f0da9f2bac07509e41",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.413Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/796.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/04/jj-lopez-dibujo.png",
+      "status": 200,
+      "bytes": 56550,
+      "sha256": "aed7ce635b12e1c90f01c953453024a6f2ee97a708dbef0d28812f59b3a5df82",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.413Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/800.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/GF5P4TC1-scaled.jpg",
+      "status": 200,
+      "bytes": 621289,
+      "sha256": "525544d0d2a830d03333864cdb37fdf50a9cce61cae25c5503f8a440047aa35b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.413Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/812.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/HF1PWC51-scaled.jpg",
+      "status": 200,
+      "bytes": 696452,
+      "sha256": "7e99ec1bfd1c61fc54a649f1c4350a1379f5d5c96027629b4c9a2825d94abd2f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.414Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/822.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/photo_2022-04-21-11.23.03.jpeg",
+      "status": 200,
+      "bytes": 178345,
+      "sha256": "27b9a8ba965e12c3649168e8acd666cdfe34e64ced3feba7b3b8a1f3530bea26",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.414Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/825.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/HF1PWT71-scaled.jpg",
+      "status": 200,
+      "bytes": 498832,
+      "sha256": "ea7e7d702d980a1eec7fe305b495baa9f52cf06f63b4287e611c197dc0c1e4dc",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.414Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/828.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/eugenio-manzano-dibujo.png",
+      "status": 200,
+      "bytes": 48702,
+      "sha256": "264e5ab37692939f93787593733d34a3578e32d5ea3f34fb38b381a9453b34aa",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.414Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/830.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/ana-beatriz-dibujo.png",
+      "status": 200,
+      "bytes": 66428,
+      "sha256": "e8282ec4634b28f1568f5623a19b7c6338fd2eb55eb89b7339644b8448d96d65",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.414Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/844.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/zafra.jpg",
+      "status": 200,
+      "bytes": 97897,
+      "sha256": "0618539996c38e5ccd43d1a4bf48a60cb0fd9c6a3ec748a2643791c6ed9432db",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.414Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/856.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/oscar-marin-dibujo.png",
+      "status": 200,
+      "bytes": 63835,
+      "sha256": "371ad165bdccf1e2bc277e9b3beb5ada85cb6026219fa668f6bd62c92839593b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.415Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/860.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/05/miguel-cordoba-dibujo.png",
+      "status": 200,
+      "bytes": 71483,
+      "sha256": "cea23473d59a6a76da02e4cf4a5e4b971869629f1fc6c8d34fa1fd8f9bdb6b25",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.415Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/870.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/06/Taller-Talavera-Ruraltivity.jpeg",
+      "status": 200,
+      "bytes": 122349,
+      "sha256": "933166f276c89440b4729ac87a0b6c262301065da162bda314926f3df5a6f4bd",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.415Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/882.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/06/smara-emprende-kpYD-U170335375422d2G-624x385@Hoy.jpg",
+      "status": 200,
+      "bytes": 47668,
+      "sha256": "5d14c7d10f004380f2f5d0ef15f944e92c32736363144b5dec2a03968e21959e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.415Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/889.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/06/maria-de-guia-dibujo.png",
+      "status": 200,
+      "bytes": 87015,
+      "sha256": "a6fdc5dd953ca671831c03e1dc2a0facc3e703a2147f52fad14058ea95bb52c9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.415Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/894.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/06/eme.png",
+      "status": 200,
+      "bytes": 1052437,
+      "sha256": "d316fd3d1d85e11dc0b2694635254f483068500a623f85a44fbc100ea2752a9f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.416Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/907.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/06/alvaro-suarez-dibujo.png",
+      "status": 200,
+      "bytes": 54587,
+      "sha256": "4a0ed7296c648cdc8b275c70c1c52cddddd78791e26e89b84d2494659a6c8619",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.416Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/910.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/07/restobar.jpg",
+      "status": 200,
+      "bytes": 44500,
+      "sha256": "c6a260ea00f5dc8bc7c6b57fd12e256d357273268844aaaff1b3543414a6c1ce",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.416Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/913.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/07/WhatsApp-Image-2022-02-11-at-10.25.03.jpeg",
+      "status": 200,
+      "bytes": 96663,
+      "sha256": "79b20713ac0e19abbbe103e97ed32a002fc68af808cac06b839bac3c6c364e62",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.416Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/918.jpeg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/07/FRAMES_JERTE_02.jpg",
+      "status": 200,
+      "bytes": 318142,
+      "sha256": "2c9dd703b28c6d8f45baeec21ddc208f5f99c303e4bf176516ed557ce00d0df7",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.416Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/921.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/07/FRAMES_JERTE_01.jpg",
+      "status": 200,
+      "bytes": 522057,
+      "sha256": "ea72e99a72314bbc32acdff907d8d35a93fa03ece66a6309fa3e2b26be1696c3",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.417Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/922.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/09/programa-emprendimiento.jpg",
+      "status": 200,
+      "bytes": 107513,
+      "sha256": "ce9e83f52731bb1f44d04e5668c13aadf2a8154a3665f810aed1f897e9f44225",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.417Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/926.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/09/173339165-624x415-1.jpg",
+      "status": 200,
+      "bytes": 33359,
+      "sha256": "5a78ec07bc4c3a83721392e954b763003a4c0625dc68167caa61206b9fc71895",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.417Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/930.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/10/HF1NERY1-scaled.jpg",
+      "status": 200,
+      "bytes": 594795,
+      "sha256": "42d599323aa396748d8f34711d92aa9cfde8eeece65f9d603747b78a57bd0198",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.417Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/945.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/10/pilar-garcia-dibujo.png",
+      "status": 200,
+      "bytes": 104653,
+      "sha256": "8c8cac246fa3049256d46c89397136ebb6364d23d51d1c3e9e503cf705e17773",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.418Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/950.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/10/nomadic.jpg",
+      "status": 200,
+      "bytes": 39920,
+      "sha256": "88c5444a70812e1f0689c4a98342e98b32cd24cc2581b1c4bbea13c7d36ea892",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.418Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/960.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/10/cesar-ramirez-dibujo.png",
+      "status": 200,
+      "bytes": 65170,
+      "sha256": "dffe1845561aa684e8eb60e05d9d5e727576c1b2ec40ea97fc5d1a53fe9e25f9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.418Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/962.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/10/m-cruz-sanchez-dibujo.png",
+      "status": 200,
+      "bytes": 61616,
+      "sha256": "24f017bd345682872c6a5e49d2ef8fb9816eb354a2d5b7f932913227b50ce7da",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.418Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/972.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/10/uex.jpg",
+      "status": 200,
+      "bytes": 32130,
+      "sha256": "62e4213b4f905e7ac8c01227995ce784838c30785ba75ada5b14b5af9673dbfe",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.418Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/983.jpg"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-content/uploads/2022/10/m-maldonado-dibujo.png",
+      "status": 200,
+      "bytes": 79051,
+      "sha256": "0fa8b7e046ba6e532cd4e253d6c11e713f117aa878bfa6d94433d986ac6749a5",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.418Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media/986.png"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/media?per_page=100&page=1&_fields=id,date,slug,source_url,mime_type,media_details,alt_text,post",
+      "status": 200,
+      "bytes": 434560,
+      "sha256": "7dbc9e975748ba6369829dfc4c8cc489784903f5604309b5a195366d633f61d3",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.418Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media-page-1.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/media?per_page=100&page=2&_fields=id,date,slug,source_url,mime_type,media_details,alt_text,post",
+      "status": 200,
+      "bytes": 438705,
+      "sha256": "02061b91b405ed4c37a55ea66f40ec341ee7ab8affb2cd36fbb68ed96b1ee98f",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.419Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media-page-2.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/media?per_page=100&page=3&_fields=id,date,slug,source_url,mime_type,media_details,alt_text,post",
+      "status": 200,
+      "bytes": 140288,
+      "sha256": "37bf3fc84fa8787d2502996ea031f0f57289c1d92e93dc4978bfbb50d3114c4b",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.419Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media-page-3.json"
+    },
+    {
+      "url": "",
+      "status": 200,
+      "bytes": 1013547,
+      "sha256": "ac2f979f70355436c6706a8916537af8a284f45989a433fd4d7a60d058101b22",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.420Z",
+      "file": "src/data/raw/wordpress/2026-11-23/media.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/ediciones-anteriores/",
+      "status": 200,
+      "bytes": 301565,
+      "sha256": "ec92f7b57a7b52fda759b1297979b8cace97cc82eaab288a217e77746dbf9fcd",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.420Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/ediciones-anteriores.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/",
+      "status": 200,
+      "bytes": 465130,
+      "sha256": "ac4324bac08c7815d940df89e270eaf2401c52aa8fb57add03311889aa8f5736",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/instagram.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/login/",
+      "status": 200,
+      "bytes": 59687,
+      "sha256": "9ff5c6444677e89cd5670878128cdd522895dd98ecf6ba31dbd8a98293a5d4aa",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/login.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/logout/",
+      "status": 200,
+      "bytes": 59688,
+      "sha256": "31c768cf38d0728df1ed0e063258464bee151d6aec9e0b9b29a4c63711dfdc46",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/logout.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/lostpassword/",
+      "status": 200,
+      "bytes": 60026,
+      "sha256": "ad4d76daf815fe3465d98f0d564a19bace1239909229f3d7e2405eb095593ee6",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/lostpassword.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/register/",
+      "status": 200,
+      "bytes": 59730,
+      "sha256": "c0b37ed7eea5281483167aeb7458d0c9d3dc3e38f03500547e064b26f328fad8",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/register.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/resetpass/",
+      "status": 200,
+      "bytes": 60197,
+      "sha256": "4ef707359f7994a386c44afaef6883b63049c8f8ed0747ffd2e81c8392e55884",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/resetpass.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/your-profile/",
+      "status": 200,
+      "bytes": 59770,
+      "sha256": "a9b36a9cb5b6de55a10b7e3372dcd95b3c3109d7fc38b9475a10f497da23a6f9",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages/your-profile.html"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/pages?per_page=100&page=1&_fields=id,date,modified,slug,link,title,status,type",
+      "status": 200,
+      "bytes": 2307,
+      "sha256": "679b49d63b15aeb59767420a6f749bdf059198942da1d1f668a2a6f47b20c05c",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages-page-1.json"
+    },
+    {
+      "url": "",
+      "status": 200,
+      "bytes": 2307,
+      "sha256": "679b49d63b15aeb59767420a6f749bdf059198942da1d1f668a2a6f47b20c05c",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.421Z",
+      "file": "src/data/raw/wordpress/2026-11-23/pages.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/posts?per_page=100&page=1&_fields=id,date,modified,slug,link,title,excerpt,content,categories,featured_media,author,status,type",
+      "status": 200,
+      "bytes": 1228396,
+      "sha256": "58a58f6936fbde7dd52a61266588295428ff45c2187a00e92a966b601e01c4a5",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.422Z",
+      "file": "src/data/raw/wordpress/2026-11-23/posts-page-1.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/posts?per_page=100&page=2&_fields=id,date,modified,slug,link,title,excerpt,content,categories,featured_media,author,status,type",
+      "status": 200,
+      "bytes": 747701,
+      "sha256": "eac5d89bd855c8aa0b8e34f1ab4685236e888c459517e4179c874f1d143d1b23",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.423Z",
+      "file": "src/data/raw/wordpress/2026-11-23/posts-page-2.json"
+    },
+    {
+      "url": "",
+      "status": 200,
+      "bytes": 1976094,
+      "sha256": "1cd3a3050e2c2fd1b142727dc334e5839a2808f8d06da2ac09cb135ac1c7917e",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.425Z",
+      "file": "src/data/raw/wordpress/2026-11-23/posts.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/users?per_page=100&page=1&_fields=id,name,slug,description",
+      "status": 200,
+      "bytes": 189,
+      "sha256": "4feed85704652bfaee373349facd71617b4c4841bb56fca6910404dd0aff16ee",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.425Z",
+      "file": "src/data/raw/wordpress/2026-11-23/users-page-1.json"
+    },
+    {
+      "url": "https://www.hoyextremaduraesfuturo.es/wp-json/wp/v2/users?per_page=100&page=2&_fields=id,name,slug,description",
+      "status": 200,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.425Z",
+      "file": "src/data/raw/wordpress/2026-11-23/users-page-2.json"
+    },
+    {
+      "url": "",
+      "status": 200,
+      "bytes": 189,
+      "sha256": "4feed85704652bfaee373349facd71617b4c4841bb56fca6910404dd0aff16ee",
+      "contentType": "",
+      "fetchedAt": "2026-11-22T23:50:58.425Z",
+      "file": "src/data/raw/wordpress/2026-11-23/users.json"
+    }
+  ]
+}
