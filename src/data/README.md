@@ -7,7 +7,7 @@ datos, un comando de captura y una comprobación.
 
 | Fichero | Qué es | Se actualiza |
 |---|---|---|
-| `noticias-hoy.json` | Piezas de HOY: entrevistas y encuentros de 2025–2026. | `npm run sync`, cada día |
+| `noticias-hoy.json` | Piezas de HOY: entrevistas y encuentros de 2025–2026 (39). | `npm run sync`, cada día |
 | `ediciones.json` | Las 183 piezas del WordPress original (2021–2025), con su contenido. | Congelado |
 | `videos.json` | Vídeos del canal de YouTube, con miniatura local. | `npm run sync`, cada día |
 | `encuentros.json` | Catálogo de encuentros: 7 eventos, 89 ediciones con vídeo y 3 crónicas. | Congelado |

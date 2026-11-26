@@ -1,0 +1,41 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import EventPoster from "../components/EventPoster.astro";
+import { events } from "../lib/data";
+import { SITE } from "../lib/site";
+
+const description =
+  "Los carteles de las citas del foro Extremadura es Futuro HOY: cada encuentro con su cartel, su ponente, su fecha, su sitio, su vídeo y su crónica.";
+---
+
+<BaseLayout
+  title="Carteles de los encuentros"
+  description={description}
+>
+  <div class="mx-auto max-w-[1280px] px-5 lg:px-8">
+    <SectionHeader
+      title="Carteles"
+      description="Los carteles de las citas del foro. Cada uno conserva su ponente, su fecha, su sitio y su cartel original, y enlaza a la ficha completa con el vídeo y la crónica."
+      count={events.length}
+      countLabel="carteles"
+      actionHref={SITE.hoy.tematica}
+      actionLabel="Ver en HOY"
+    />
+  </div>
+
+  <section class="mx-auto max-w-[1280px] space-y-10 px-5 pb-16 lg:px-8 lg:pb-24">
+    {events.map((event) => (
+      <EventPoster event={event} headingLevel="h2" />
+    ))}
+
+    {events.length === 0 && (
+      <div class="border-2 border-ink bg-lemon p-8">
+        <p class="display text-4xl">Sin carteles todavía</p>
+        <p class="serif mt-3 max-w-xl text-lg">
+          Cuando se anuncie la próxima cita, su cartel aparecerá aquí.
+        </p>
+      </div>
+    )}
+  </section>
+</BaseLayout>

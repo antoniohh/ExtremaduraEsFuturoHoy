@@ -30,7 +30,14 @@ import SectionHeader from "../components/SectionHeader.astro";
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
   <script is:inline>
     window.addEventListener("DOMContentLoaded", function () {
-      if (!window.PagefindUI) return;
+      if (!window.PagefindUI) {
+        document.getElementById("search").innerHTML =
+          '<div class="border-2 border-ink bg-lemon p-6 lg:p-8">' +
+          '<p class="display text-3xl lg:text-4xl">El índice de búsqueda se genera al construir el sitio</p>' +
+          '<p class="serif mt-3 max-w-xl text-lg leading-snug text-ink/75">En desarrollo no existe todavía. Ejecuta <code>npm run build &amp;&amp; npm run preview</code> y vuelve a abrir esta página: la búsqueda estará lista.</p>' +
+          '</div>';
+        return;
+      }
       new window.PagefindUI({
         element: "#search",
         showSubResults: true,

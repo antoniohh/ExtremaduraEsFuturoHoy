@@ -1,7 +1,7 @@
 # Plan maestro — Extremadura es Futuro HOY
 
-**Versión:** 1.3 · 26 de noviembre de 2026
-**Estado:** revisado. El sitio se redujo a cuatro secciones (Entrevistas, Encuentros, Vídeos y Ediciones), solo hay dos tipos de pieza (entrevista y encuentro), Instagram y TikTok quedaron fuera del alcance y el gestor de paquetes pasó de pnpm a npm. Este documento conserva el plan original; donde diga lo contrario, manda la versión 1.3 y `AGENTS.md`.
+**Versión:** 1.4 · 27 de noviembre de 2026
+**Estado:** revisado. El sitio quedó en Inicio, Entrevistas, Encuentros, Carteles, Vídeos y Ediciones, solo hay dos tipos de pieza (entrevista y encuentro), Instagram y TikTok quedaron fuera del alcance y el gestor de paquetes pasó de pnpm a npm. Este documento conserva el plan original; donde diga lo contrario, manda la versión 1.3 y `AGENTS.md`.
 
 > **Implementación actual:** portada, entrevistas (94), encuentros (127 piezas + 99 registros de catálogo), vídeos (133), ediciones (archivo completo de 221 piezas), búsqueda y 183 fichas de archivo. Datos reales de HOY y del WordPress original. Build verificado y workflow diario a la 01:00.
 **Objetivo:** sustituir el WordPress actual de `hoyextremaduraesfuturo.es` por un sitio editorial y social, estático, rápido, accesible y pensado para SEO, que reutilice el contenido de HOY y las redes del proyecto sin canibalizar al diario.

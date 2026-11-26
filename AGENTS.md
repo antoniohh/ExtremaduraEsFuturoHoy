@@ -101,11 +101,11 @@ npm run check && npm run validate && npm run build
 ### Totales editoriales
 
 - **222 piezas** = 39 HOY + 183 ediciones.
-- **95 entrevistas**.
-- **127 encuentros**.
+- **93 entrevistas**.
+- **129 encuentros**.
 - Solo existen esos dos tipos: no hay “reportaje”.
 - **99 registros de encuentro**: 7 eventos con página, 89 ediciones con vídeo y 3 crónicas.
-- **204 páginas** generadas.
+- **205 páginas** generadas.
 
 ### Esquema de artículo
 
@@ -141,7 +141,7 @@ type Article = {
 Solo hay dos tipos de pieza: `entrevista` y `encuentro`.
 
 - **HOY 2025–2026**
-  - `encuentro` si la URL contiene `encuentro`, termina en `-ga.html` o el título incluye “así fue el encuentro” / “charla-coloquio”.
+  - `encuentro` si la URL o el título contienen `encuentro` o `foro`, termina en `-ga.html` o el título incluye “así fue el encuentro” / “charla-coloquio”.
   - `entrevista` en el resto.
 - **Archivo WordPress**
   - categoría `Encuentros` → `encuentro`.
@@ -168,10 +168,11 @@ Las 89 ediciones están contrastadas con la página “Ediciones anteriores” d
 | Ruta | Contenido |
 | :--- | :--- |
 | `/` | Portada: lead, último, río, voces, vídeos, archivo |
-| `/entrevistas/` | 94 entrevistas |
+| `/entrevistas/` | 93 entrevistas |
 | `/entrevistas/[slug]/` | Ficha local de las entrevistas del archivo |
-| `/encuentros/` | 7 eventos + 89 ediciones con vídeo + 3 crónicas |
+| `/encuentros/` | 129 piezas de encuentro + 89 ediciones con vídeo + 3 crónicas |
 | `/encuentros/[slug]/` | Detalle de evento o ficha de encuentro del archivo |
+| `/carteles/` | Los 7 carteles de las citas, a lo grande |
 | `/videos/` | 133 vídeos de YouTube con miniatura local |
 | `/ediciones/` | Archivo completo por año: 222 piezas |
 | `/sobre-el-proyecto/` | Proyecto y equipo |
@@ -212,7 +213,7 @@ Las fuentes se autoalojan en `public/fonts/`. No cargar Google Fonts en producci
 
 ### Cabeceras
 
-- `SectionHeader` (Entrevistas, Encuentros, Vídeos, Ediciones, Buscar): banda de color con **solo el título grande**; descripción y acciones debajo.
+- `SectionHeader` (Entrevistas, Encuentros, Carteles, Vídeos, Ediciones, Buscar): banda de color con **solo el título grande**; descripción y acciones debajo.
 
 ### Título principal de portada
 
@@ -284,7 +285,7 @@ Los botones mantienen su hover de fondo propio.
 - `robots.txt` con sitemap.
 - `.htaccess` generado con **185 redirecciones 301** (183 piezas + `/ediciones-anteriores/` + `/youtube/` → `/videos/`).
 - Imágenes con `alt`, dimensiones, `srcset` y crédito.
-- Pagefind indexa 204 páginas.
+- Pagefind indexa 205 páginas.
 - No crear páginas de etiquetas vacías ni duplicar listados por query.
 
 ---
@@ -367,7 +368,7 @@ npm run build
 
 Y revisa:
 
-- 204 páginas.
+- 205 páginas.
 - 0 incidencias de H1/JSON-LD/descripciones/alt/enlaces.
 - 185 redirecciones en `.htaccess`.
 - Que `/entrevistas/` no incluya encuentros.
@@ -387,21 +388,24 @@ Y revisa:
 
 ## 11. Limitaciones conocidas
 
+- **Anuncio de próximas citas:** retirado hasta rediseñar cómo se anuncia sin cartel fijo.
 - **Formulario de contacto:** pendiente de conectar.
 - **Textos legales:** borradores `noindex`.
 - **Fichas de protagonistas y empresas:** planificadas, no implementadas.
 - **CMS:** no hay CMS; el contenido editorial se edita en JSON/MDX y Git.
 - **Despliegue:** pendiente de configurar los secretos FTP de IONOS.
-- **Tamaño del build:** ~33 MB de media local (975 archivos). Las listas usan `loading="lazy"`.
+- **Tamaño del build:** ~35 MB de media local (978 archivos). Las listas usan `loading="lazy"`.
 
 ---
 
-## 12. Criterio de aceptación de la v1.3.0
+## 12. Criterio de aceptación de la v1.4.0
 
-- 222 piezas: 39 HOY + 183 ediciones, repartidas en 95 entrevistas y 127 encuentros.
+- 222 piezas: 39 HOY + 183 ediciones, repartidas en 93 entrevistas y 129 encuentros.
 - 99 registros de encuentro: 7 eventos, 89 ediciones y 3 crónicas.
 - 133 vídeos con miniatura local.
-- 204 páginas y 185 redirecciones.
+- 205 páginas y 185 redirecciones.
+- Los 7 carteles visibles en `/carteles/`, con su crónica enlazada sola cuando existe.
+- El anuncio de próximas citas está retirado hasta rediseñarlo.
 - El sync diario incorpora piezas de HOY y vídeos del canal sin borrar nada.
 - Cabeceras alineadas y hover unificado.
 - `npm run check`, `npm run validate` y `npm run build` en verde.

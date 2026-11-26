@@ -1,17 +1,14 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SectionHeader from "../../components/SectionHeader.astro";
-import EventPoster from "../../components/EventPoster.astro";
 import NewsRow from "../../components/NewsRow.astro";
 import ArrowLink from "../../components/ArrowLink.astro";
 import {
   catalogEditions,
   chronicles,
-  hoyEncounters,
-  pastEvents,
-  upcomingEvent,
+  encounters,
 } from "../../lib/data";
-import { eventSchema } from "../../lib/seo";
+import type { Article } from "../../lib/schema";
 import { formatEventDate } from "../../lib/format";
 import { SITE } from "../../lib/site";
 
@@ -24,101 +21,75 @@ const editionsByYear = [...catalogEditions]
   }, {});
 
 const years = Object.keys(editionsByYear).sort((a, b) => Number(b) - Number(a));
-const jsonLd = upcomingEvent ? [eventSchema(upcomingEvent)] : [];
-const totalCitas = catalogEditions.length + pastEvents.length + (upcomingEvent ? 1 : 0);
+const piezasYears = [
+  ...new Set(
+    encounters.map((article) => new Date(article.publishedAt).getFullYear()),
+  ),
+].sort((a, b) => b - a);
+
+type Fila =
+  | { type: "year"; year: number; count: number }
+  | { type: "article"; article: Article };
+
+const piezas: Fila[] = piezasYears.flatMap((year) => {
+  const items = encounters.filter(
+    (article) => new Date(article.publishedAt).getFullYear() === year,
+  );
+  return [
+    { type: "year" as const, year, count: items.length },
+    ...items.map((article) => ({ type: "article" as const, article })),
+  ];
+});
+
 ---
 
 <BaseLayout
   title="Encuentros de Extremadura es Futuro"
   description="Encuentros, charlas y coloquios de Extremadura es Futuro HOY con protagonistas del talento y la empresa extremeña. Próximas citas, ediciones con vídeo y crónicas."
-  jsonLd={jsonLd}
->
+  >
   <div class="mx-auto max-w-[1280px] px-5 lg:px-8">
     <SectionHeader
       title="Encuentros"
       description="Charlas y coloquios con personas que están construyendo futuro desde Extremadura. Presenciales, abiertos y con todo el contexto: ponentes, crónica, fotos y vídeo."
-      count={totalCitas}
-      countLabel="citas"
+      count={encounters.length}
+      countLabel="piezas de encuentro"
       actionHref={SITE.hoy.tematica}
       actionLabel="Ver en HOY"
     />
-
-    {upcomingEvent ? (
-      <div class="py-10 lg:py-14">
-        <EventPoster event={upcomingEvent} variant="hero" />
-      </div>
-    ) : (
-      <div class="my-10 border-2 border-ink bg-lemon p-8">
-        <p class="display text-4xl">Próximamente</p>
-        <p class="serif mt-3 max-w-xl text-lg">
-          Estamos preparando la siguiente cita. Mientras tanto, puedes ver los
-          encuentros anteriores.
-        </p>
-      </div>
-    )}
   </div>
 
-  {pastEvents.length > 0 && (
-    <section class="mx-auto max-w-[1280px] px-5 pb-14 lg:px-8 lg:pb-20">
-      <div class="border-t-2 border-ink pt-6">
-        <h2 class="display text-4xl lg:text-5xl">Encuentros recientes</h2>
+  <section class="mx-auto max-w-[1280px] px-5 pb-14 lg:px-8 lg:pb-20">
+    <div>
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 class="display text-4xl lg:text-5xl">Las piezas de encuentro</h2>
+        <span class="label text-muted">{encounters.length} piezas</span>
       </div>
+      <p class="serif mt-3 max-w-2xl text-lg leading-snug text-ink/70">
+        Todas las crónicas, convocatorias y foros del proyecto, de 2021 a hoy.
+        Las de HOY enlazan al diario; las del archivo tienen ficha propia.
+      </p>
+    </div>
 
-      <div class="mt-8 grid gap-6 lg:grid-cols-2">
-        {pastEvents.map((event) => (
-          <article class="grid border-2 border-ink bg-paper sm:grid-cols-[180px_1fr]">
-            <img
-              src={event.image}
-              alt={`Cartel de ${event.title}`}
-              class="h-full min-h-[220px] w-full object-cover"
-              loading="lazy"
-            />
-            <div class="flex flex-col justify-between p-5">
-              <div>
-                <p class="label text-muted">
-                  {formatEventDate(event.date)} · {event.city}
-                </p>
-                <h3 class="display mt-2 text-3xl">{event.title}</h3>
-                <p class="serif mt-2 line-clamp-2 text-sm leading-snug text-ink/70">
-                  {event.description}
-                </p>
-              </div>
-              <a
-                href={`/encuentros/${event.slug}/`}
-                class="label u-link mt-5 inline-flex items-center gap-2"
-              >
-                Ver crónica
-                <span aria-hidden="true">→</span>
-              </a>
+    <div class="grid gap-x-10 md:grid-cols-2">
+      {piezas.map((fila) =>
+        fila.type === "year" ? (
+          <div
+            class="col-span-full mt-10 border-b-2 border-ink pb-2 first:mt-6"
+            id={`year-${fila.year}`}
+          >
+            <div class="flex items-end justify-between">
+              <h3 class="display text-5xl">{fila.year}</h3>
+              <span class="label text-muted">{fila.count} piezas</span>
             </div>
-          </article>
-        ))}
-      </div>
-    </section>
-  )}
+          </div>
+        ) : (
+          <NewsRow article={fila.article} />
+        ),
+      )}
+    </div>
+  </section>
 
-  {hoyEncounters.length > 0 && (
-    <section class="mx-auto max-w-[1280px] px-5 pb-14 lg:px-8 lg:pb-20">
-      <div class="border-t-2 border-ink pt-6">
-        <div class="flex flex-wrap items-end justify-between gap-4">
-          <h2 class="display text-4xl lg:text-5xl">Lo último en HOY</h2>
-          <span class="label text-muted">{hoyEncounters.length} piezas</span>
-        </div>
-        <p class="serif mt-3 max-w-2xl text-lg leading-snug text-ink/70">
-          Crónicas y convocatorias publicadas en el diario. Se actualizan solas
-          cada día.
-        </p>
-      </div>
-
-      <div class="mt-6 grid gap-x-10 md:grid-cols-2">
-        {hoyEncounters.map((article) => (
-          <NewsRow article={article} />
-        ))}
-      </div>
-    </section>
-  )}
-
-  <section class="mx-auto max-w-[1280px] px-5 pb-16 lg:px-8 lg:pb-24">
+    <section class="mx-auto max-w-[1280px] px-5 pb-16 lg:px-8 lg:pb-24">
     <div class="border-t-2 border-ink pt-6">
       <div class="flex flex-wrap items-end justify-between gap-4">
         <h2 class="display text-4xl lg:text-5xl">Ediciones con vídeo</h2>

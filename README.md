@@ -5,28 +5,36 @@
 [![Tailwind](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![SEO](https://img.shields.io/badge/SEO-JSON--LD%20%2B%20Sitemaps-brightgreen?style=flat-square)](https://schema.org)
 [![A11y](https://img.shields.io/badge/A11y-WCAG%202.2%20AA-blue?style=flat-square)](https://www.w3.org/WAI/WCAG22/quickref/)
-[![Release](https://img.shields.io/badge/Release-v1.3.0-brightgreen?style=flat-square)](https://github.com)
+[![Release](https://img.shields.io/badge/Release-v1.4.0-brightgreen?style=flat-square)](https://github.com)
 
 > Hub editorial de **Extremadura es Futuro HOY**, el proyecto de **Diario HOY**, la **Universidad de Extremadura** y su **Consejo Social** para contar el talento, la empresa y el territorio extremeño. Sitio estático construido con Astro, TypeScript, Tailwind CSS y Pagefind, con build diario en GitHub Actions y despliegue en IONOS.
 
 ---
 
-## 🚀 Release v1.3.0 — 26 de noviembre de 2026
+## 🚀 Release v1.4.0 — 27 de noviembre de 2026
 
-El sitio queda en **cuatro secciones** — Entrevistas, Encuentros, Vídeos y
-Ediciones — con solo dos tipos de pieza (entrevista y encuentro), y con un
-sistema de captura de **un solo comando** que se ejecuta solo cada día y guarda
-lo capturado en el repositorio.
+El sitio queda en **cinco accesos** — Inicio, Entrevistas, Encuentros, Carteles,
+Vídeos y Ediciones — con solo dos tipos de pieza (entrevista y encuentro) y un
+sistema de captura de **un solo comando** que corre cada día y guarda lo
+capturado en el repositorio.
 
 ### Contenido publicado
 
 - **222 piezas**: 39 de HOY (2025–2026) con enlace al artículo original y 183 del archivo 2021–2025 con ficha propia.
-- **95 entrevistas** en `/entrevistas/`, con ficha en `/entrevistas/[slug]/` para el archivo.
-- **127 encuentros**, **89 ediciones con vídeo** y **7 eventos** con página propia en `/encuentros/`.
+- **93 entrevistas** en `/entrevistas/`, con ficha en `/entrevistas/[slug]/` para el archivo.
+- **129 encuentros**, **89 ediciones con vídeo** y **7 eventos** con página propia en `/encuentros/`.
+- **Carteles**: los 7 carteles de las citas, a lo grande, en `/carteles/`.
 - **133 vídeos** en `/videos/`, con miniatura local y enlace a la reproducción; el canal se consulta por RSS cada día.
 - **Ediciones**: el archivo completo de 2021–2026, agrupado por año; crece solo con lo nuevo de HOY.
 - **185 reglas de redirección 301** generadas automáticamente para las URLs antiguas.
-- **204 páginas** construidas en total.
+- **205 páginas** construidas en total.
+
+### Encuentros
+
+- Cada pieza de encuentro se ve como noticia: en la portada, en `/encuentros/` y en su ficha.
+- La crónica de un evento se enlaza **sola** al cartel y a la ficha por ponente y fecha; cuando HOY la publica, el siguiente build la incorpora.
+- La firma también clasifica: las entrevistas las firma Daniel Vaquerizo; los encuentros y foros, Alba, Isabel o Javier.
+- El anuncio de próximas citas está retirado hasta rediseñarlo.
 
 ### Sistema
 
@@ -77,7 +85,7 @@ El objetivo es que el lector que llega desde Google o desde YouTube encuentre la
 
 ### Contenido
 
-- **222 piezas** repartidas en **95 entrevistas** y **127 encuentros**, sin tercer tipo.
+- **222 piezas** repartidas en **93 entrevistas** y **129 encuentros**, sin tercer tipo.
 - **Entrevistas y encuentros separados** en secciones propias e indexables.
 - **183 fichas de archivo** con el contenido recuperado del WordPress original, en `/entrevistas/[slug]/` o `/encuentros/[slug]/` según su tipo.
 - **7 eventos** con página de detalle, ponentes, fecha, lugar, mapa y calendario.
@@ -312,7 +320,7 @@ El workflow `.github/workflows/build.yml`:
 4. Si hay novedades, **commitea los JSON y las imágenes nuevas al repositorio** con `[skip ci]`: lo capturado queda guardado en Git, no solo publicado.
 5. Construye con `npm run build`:
    - genera `public/.htaccess` con **185 redirecciones**;
-   - construye las **204 páginas**;
+   - construye las **205 páginas**;
    - indexa con Pagefind.
 6. Sube el artefacto `dist` a GitHub Actions.
 7. Despliega en IONOS por FTP/SFTP.
@@ -409,6 +417,15 @@ Si IONOS permite SSH, se puede sustituir el paso FTP por `rsync` para un desplie
 ---
 
 ## 📋 Historial de versiones
+
+### [v1.4.0] — 2026-11-27
+
+- Nueva sección **Carteles** con los 7 carteles a lo grande, y enlace **Inicio** en el menú.
+- Las piezas de encuentro se ven como noticias: portada y listado completo de 129 piezas.
+- La crónica de cada encuentro se enlaza sola por ponente y fecha; la firma clasifica entrevistas y encuentros.
+- Fuera el sistema de anuncio de próximas citas hasta rediseñarlo.
+- La búsqueda avisa en desarrollo de que el índice se genera al construir.
+- 222 piezas (93 entrevistas + 129 encuentros), 133 vídeos, 205 páginas.
 
 ### [v1.3.0] — 2026-11-26
 

@@ -149,13 +149,23 @@ function extractArticle(html: string, url: string): Article | null {
       : String(image?.url ?? image?.["@id"] ?? "");
   const author = (Array.isArray(news.author) ? news.author[0] : news.author) ?? {};
 
+  // Los encuentros y foros los firman Alba, Isabel o Javier;
+  // las entrevistas, Daniel Vaquerizo. La firma es la señal más fiable.
+  const FIRMA_ENCUENTROS = ["alba", "isabel", "javier"];
+  const firma = String(author.name ?? "")
+    .split(" ")[0]
+    ?.toLowerCase();
+
   const urlValue = url.toLowerCase();
   const titleValue = title.toLowerCase();
   const kind =
     urlValue.includes("encuentro") ||
+    urlValue.includes("foro") ||
     urlValue.endsWith("-ga.html") ||
     titleValue.includes("así fue el encuentro") ||
-    titleValue.includes("charla-coloquio")
+    titleValue.includes("charla-coloquio") ||
+    titleValue.includes("foro") ||
+    (firma ? FIRMA_ENCUENTROS.includes(firma) : false)
       ? "encuentro"
       : "entrevista";
 

@@ -1,14 +1,6 @@
 ---
-import { upcomingEvent } from "../lib/data";
-import { formatEventDate } from "../lib/format";
-
-const eventText = upcomingEvent
-  ? `Próximo encuentro · ${formatEventDate(upcomingEvent.date)} · ${upcomingEvent.city} · ${upcomingEvent.title}`
-  : "Próximo encuentro · muy pronto";
-
 const items = [
-  eventText,
-  "Asistencia libre hasta completar aforo",
+  "Encuentros con vídeo y crónica",
   "Entrevistas",
   "Encuentros",
   "Talento extremeño",

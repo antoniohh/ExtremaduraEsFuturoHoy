@@ -1,66 +1,34 @@
 ---
 import { ArrowRight, CalendarDays, Clock, MapPin } from "@lucide/astro";
 import type { Event } from "../lib/schema";
+import { findEventArticle } from "../lib/data";
 import { formatEventDate, formatShortDate } from "../lib/format";
 
 interface Props {
   event: Event;
-  variant?: "hero" | "compact";
   showCta?: boolean;
   showDescription?: boolean;
   headingLevel?: "h1" | "h2";
 }
 
-const {
-  event,
-  variant = "hero",
-  showCta = true,
-  showDescription = true,
-  headingLevel = "h2",
-} = Astro.props;
-const isCompact = variant === "compact";
+const { event, showCta = true, showDescription = true, headingLevel = "h2" } =
+  Astro.props;
 const Heading = headingLevel;
+
+// La crónica se reconoce sola: cuando el sync la captura, el cartel la enlaza.
+const cronica = findEventArticle(event);
 ---
 
-{isCompact ? (
-  <article class="border-2 border-ink bg-lemon p-5 text-ink">
-    <div class="flex items-center justify-between gap-3">
-      <span class="label">Próximo encuentro</span>
-      <span class="label">{formatShortDate(event.date)}</span>
-    </div>
-    <h3 class="display mt-4 text-3xl">{event.title}</h3>
-    {event.subtitle && <p class="serif mt-2 text-sm leading-snug">{event.subtitle}</p>}
-    <div class="label mt-4 flex flex-wrap items-center gap-x-3 gap-y-1">
-      <span class="inline-flex items-center gap-1.5">
-        <MapPin size={12} stroke-width={2} aria-hidden="true" />
-        {event.city}
-      </span>
-      <span class="inline-flex items-center gap-1.5">
-        <Clock size={12} stroke-width={2} aria-hidden="true" />
-        {event.time}
-      </span>
-    </div>
-    {showCta && (
-      <a
-        href={`/encuentros/${event.slug}/`}
-        class="label u-link mt-5 inline-flex items-center gap-2"
-      >
-        Ver encuentro
-        <ArrowRight size={14} stroke-width={2} aria-hidden="true" />
-      </a>
-    )}
-  </article>
-) : (
   <article class="relative overflow-hidden border-2 border-ink bg-lemon text-ink">
     <div class="flex items-center justify-between gap-4 border-b-2 border-ink px-5 py-3 lg:px-8">
-      <span class="label">Encuentro presencial</span>
+      <span class="label">Encuentro</span>
       <span class="label">{formatShortDate(event.date)}</span>
     </div>
 
     <div class="grid lg:grid-cols-12">
       <div class="relative p-6 lg:col-span-7 lg:p-10">
-        <span class="sticker absolute -right-2 top-4 lg:right-6">Asistencia libre</span>
-        <div class="bracket-frame">
+        
+        <div>
           <Heading class="display max-w-2xl text-[clamp(2.2rem,4vw,3.6rem)] leading-[0.95]">
             {event.title}
           </Heading>
@@ -108,6 +76,21 @@ const Heading = headingLevel;
           </div>
         )}
 
+        {cronica && (
+          <div class="mt-6 border-t border-ink/20 pt-4">
+            <p class="label">Crónica</p>
+            <a
+              href={cronica.href}
+              {...(cronica.href.startsWith("http")
+                ? { target: "_blank", rel: "noopener noreferrer" }
+                : {})}
+              class="u-link serif mt-1.5 block text-base font-semibold leading-snug"
+            >
+              {cronica.title}
+            </a>
+          </div>
+        )}
+
         {showCta && (
           <a
             href={`/encuentros/${event.slug}/`}
@@ -129,4 +112,3 @@ const Heading = headingLevel;
       </div>
     </div>
   </article>
-)}

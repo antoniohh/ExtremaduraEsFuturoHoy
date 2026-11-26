@@ -6,8 +6,7 @@ import ArticleMeta from "../../components/ArticleMeta.astro";
 import EventPoster from "../../components/EventPoster.astro";
 import NewsRow from "../../components/NewsRow.astro";
 import ArrowLink from "../../components/ArrowLink.astro";
-import { articles, ediciones, events } from "../../lib/data";
-import { getRelatedArticles } from "../../lib/data";
+import { articles, ediciones, events, getRelatedArticles } from "../../lib/data";
 import {
   articleSchema,
   breadcrumbSchema,
@@ -48,36 +47,7 @@ const relatedArticles = isEvent
       .filter((item) => item.kind === "encuentro" && item.id !== ficha?.id)
       .slice(0, 4);
 
-let icsHref = "";
-let mapHref = "";
 
-if (isEvent && event) {
-  const [hours, minutes] = (event.time || "18:00").split(":").map(Number);
-  const endHours = (hours + 2) % 24;
-  const datePart = event.date.replace(/-/g, "");
-  const dtStart = `${datePart}T${String(hours).padStart(2, "0")}${String(minutes).padStart(2, "0")}00`;
-  const dtEnd = `${datePart}T${String(endHours).padStart(2, "0")}${String(minutes).padStart(2, "0")}00`;
-
-  const ics = [
-    "BEGIN:VCALENDAR",
-    "VERSION:2.0",
-    "PRODID:-//Extremadura es Futuro HOY//ES",
-    "BEGIN:VEVENT",
-    `UID:${event.slug}@hoyextremaduraesfuturo.es`,
-    `DTSTART:${dtStart}`,
-    `DTEND:${dtEnd}`,
-    `SUMMARY:${event.title}`,
-    `LOCATION:${event.place}, ${event.city}`,
-    `DESCRIPTION:${event.description.replace(/\n/g, " ")}`,
-    "END:VEVENT",
-    "END:VCALENDAR",
-  ].join("\r\n");
-
-  icsHref = `data:text/calendar;charset=utf-8,${encodeURIComponent(ics)}`;
-  mapHref = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    `${event.place}, ${event.city}, ${event.province || "Extremadura"}`,
-  )}`;
-}
 
 const pageTitle = isEvent
   ? `${event?.title} · ${event?.city}`
@@ -184,36 +154,12 @@ const jsonLd = isEvent
                 {event.city}{event.province ? ` (${event.province})` : ""}
               </p>
 
-              <div class="mt-6 flex flex-col gap-3">
-                {event.status === "upcoming" ? (
-                  <>
-                    <a
-                      href={mapHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="label inline-flex items-center justify-center border-2 border-ink bg-ink px-4 py-3 text-paper transition-colors hover:bg-green"
-                    >
-                      Cómo llegar
-                    </a>
-                    <a
-                      href={icsHref}
-                      download={`${event.slug}.ics`}
-                      class="label inline-flex items-center justify-center border-2 border-ink px-4 py-3 transition-colors hover:bg-paper"
-                    >
-                      Añadir al calendario
-                    </a>
-                  </>
-                ) : (
-                  <p class="label border-2 border-ink px-4 py-3 text-center">
-                    Encuentro celebrado
-                  </p>
-                )}
+              <div class="mt-6">
+                <p class="label border-2 border-ink px-4 py-3 text-center">
+                  Encuentro celebrado
+                </p>
               </div>
 
-              <p class="mt-5 text-xs leading-relaxed text-ink/60">
-                Asistencia libre hasta completar aforo. Si el aforo está
-                completo, se respetará el orden de acceso.
-              </p>
             </div>
           </aside>
         </div>
