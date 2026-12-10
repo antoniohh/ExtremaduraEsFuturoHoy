@@ -93,7 +93,7 @@ npm run check && npm run validate && npm run build
 | :--- | :--- | ---: |
 | `src/data/noticias-hoy.json` | HOY, crece con el sync diario | 39 |
 | `src/data/ediciones.json` | Archivo WordPress 2021–2025, congelado | 183 |
-| `src/data/videos.json` | Vídeos del canal, crece con el sync diario | 133 |
+| `src/data/videos.json` | Vídeos del canal, crece con el sync diario | 135 |
 | `src/data/encuentros.json` | Catálogo de encuentros, congelado | 99 |
 | `src/data/sync-status.json` | Última sincronización | — |
 | `src/data/raw/` | Evidencia cruda de la gran captura de noviembre | — |
@@ -173,7 +173,7 @@ Las 89 ediciones están contrastadas con la página “Ediciones anteriores” d
 | `/encuentros/` | 129 piezas de encuentro + 89 ediciones con vídeo + 3 crónicas |
 | `/encuentros/[slug]/` | Detalle de evento o ficha de encuentro del archivo |
 | `/carteles/` | Los 7 carteles de las citas, a lo grande |
-| `/videos/` | 133 vídeos de YouTube con miniatura local |
+| `/videos/` | 135 vídeos de YouTube con miniatura local |
 | `/ediciones/` | Archivo completo por año: 222 piezas |
 | `/sobre-el-proyecto/` | Proyecto y equipo |
 | `/colaboradores/` | Instituciones |
@@ -394,19 +394,19 @@ Y revisa:
 - **Fichas de protagonistas y empresas:** planificadas, no implementadas.
 - **CMS:** no hay CMS; el contenido editorial se edita en JSON/MDX y Git.
 - **Despliegue:** pendiente de configurar los secretos FTP de IONOS.
-- **Tamaño del build:** ~35 MB de media local (978 archivos). Las listas usan `loading="lazy"`.
+- **Tamaño del build:** ~35 MB de media local (980 archivos). Las listas usan `loading="lazy"`.
 
 ---
 
-## 12. Criterio de aceptación de la v1.4.0
+## 12. Criterio de aceptación de la v1.4.1
 
 - 222 piezas: 39 HOY + 183 ediciones, repartidas en 93 entrevistas y 129 encuentros.
 - 99 registros de encuentro: 7 eventos, 89 ediciones y 3 crónicas.
-- 133 vídeos con miniatura local.
+- 135 vídeos con miniatura local.
 - 205 páginas y 185 redirecciones.
 - Los 7 carteles visibles en `/carteles/`, con su crónica enlazada sola cuando existe.
 - El anuncio de próximas citas está retirado hasta rediseñarlo.
-- El sync diario incorpora piezas de HOY y vídeos del canal sin borrar nada.
+- El sync diario incorpora piezas de HOY y vídeos del canal por RSS (atributos `@_href`/`@_url`, reutilización de imágenes locales y fallback de miniatura) sin borrar nada.
 - Cabeceras alineadas y hover unificado.
 - `npm run check`, `npm run validate` y `npm run build` en verde.
 - Lighthouse: 92/100/100/100.

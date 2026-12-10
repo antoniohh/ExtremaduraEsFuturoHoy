@@ -5,18 +5,23 @@
 [![Tailwind](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![SEO](https://img.shields.io/badge/SEO-JSON--LD%20%2B%20Sitemaps-brightgreen?style=flat-square)](https://schema.org)
 [![A11y](https://img.shields.io/badge/A11y-WCAG%202.2%20AA-blue?style=flat-square)](https://www.w3.org/WAI/WCAG22/quickref/)
-[![Release](https://img.shields.io/badge/Release-v1.4.0-brightgreen?style=flat-square)](https://github.com)
+[![Release](https://img.shields.io/badge/Release-v1.4.1-brightgreen?style=flat-square)](https://github.com)
 
 > Hub editorial de **Extremadura es Futuro HOY**, el proyecto de **Diario HOY**, la **Universidad de Extremadura** y su **Consejo Social** para contar el talento, la empresa y el territorio extremeño. Sitio estático construido con Astro, TypeScript, Tailwind CSS y Pagefind, con build diario en GitHub Actions y despliegue en IONOS.
 
 ---
 
-## 🚀 Release v1.4.0 — 27 de noviembre de 2026
+## 🚀 Release v1.4.1 — 10 de diciembre de 2026
 
-El sitio queda en **cinco accesos** — Inicio, Entrevistas, Encuentros, Carteles,
-Vídeos y Ediciones — con solo dos tipos de pieza (entrevista y encuentro) y un
-sistema de captura de **un solo comando** que corre cada día y guarda lo
-capturado en el repositorio.
+Corrección de la sincronización diaria de YouTube y del manejo de imágenes
+locales en `npm run sync`, con captura de los **2 nuevos vídeos** del canal
+(135 vídeos en total con miniatura local).
+
+### Novedades de la v1.4.1
+
+- **RSS de YouTube (`scripts/sync.ts`)**: lectura correcta de los atributos XML (`@_href` y `@_url`) de `fast-xml-parser`, soporte para `link` y `media:thumbnail` como objeto o array y fallback automático a `hqdefault.jpg` para no dejar nunca `thumbnail` vacío.
+- **Imágenes locales (`downloadImage`)**: si el `.webp` ya existe en disco se reutiliza y se devuelven sus metadatos (`path`, `bytes`, `sha256`) en lugar de caer a la URL remota; en `syncHoy()` se conserva además la URL original de HOY en `media[0].sourceUrl` y no se regeneran variantes `480`/`800` ya existentes.
+- **Contenido incorporado**: 2 vídeos nuevos capturados del canal (`45c3OXhBaFE` y `ddI8xgXLqKA`) con sus miniaturas WebP en `public/media/youtube/`.
 
 ### Contenido publicado
 
@@ -24,7 +29,7 @@ capturado en el repositorio.
 - **93 entrevistas** en `/entrevistas/`, con ficha en `/entrevistas/[slug]/` para el archivo.
 - **129 encuentros**, **89 ediciones con vídeo** y **7 eventos** con página propia en `/encuentros/`.
 - **Carteles**: los 7 carteles de las citas, a lo grande, en `/carteles/`.
-- **133 vídeos** en `/videos/`, con miniatura local y enlace a la reproducción; el canal se consulta por RSS cada día.
+- **135 vídeos** en `/videos/`, con miniatura local y enlace a la reproducción; el canal se consulta por RSS cada día.
 - **Ediciones**: el archivo completo de 2021–2026, agrupado por año; crece solo con lo nuevo de HOY.
 - **185 reglas de redirección 301** generadas automáticamente para las URLs antiguas.
 - **205 páginas** construidas en total.
@@ -56,7 +61,7 @@ capturado en el repositorio.
 - Auditoría interna: **0 incidencias** de H1, JSON-LD, descripciones, imágenes sin `alt` o enlaces internos.
 - Lighthouse en portada (última medición, v1.0.0): **92 Performance · 100 Accesibilidad · 100 Buenas prácticas · 100 SEO**.
 
-> **Tag pendiente:** `v1.3.0`. El tag lo crea el responsable del repositorio; este README solo documenta la release.
+> **Tag pendiente:** `v1.4.1`. El tag lo crea el responsable del repositorio; este README solo documenta la release.
 
 ### Limitaciones conocidas
 
@@ -89,7 +94,7 @@ El objetivo es que el lector que llega desde Google o desde YouTube encuentre la
 - **Entrevistas y encuentros separados** en secciones propias e indexables.
 - **183 fichas de archivo** con el contenido recuperado del WordPress original, en `/entrevistas/[slug]/` o `/encuentros/[slug]/` según su tipo.
 - **7 eventos** con página de detalle, ponentes, fecha, lugar, mapa y calendario.
-- **133 vídeos de YouTube** en `/videos/`, con miniatura local.
+- **135 vídeos de YouTube** en `/videos/`, con miniatura local.
 - **Archivo completo por año** en `/ediciones/`.
 
 ### Diseño
@@ -158,7 +163,7 @@ El objetivo es que el lector que llega desde Google o desde YouTube encuentre la
                                        │
                          ┌─────────────▼───────────────┐
                          │  Astro build                │
-                         │  204 páginas + sitemaps     │
+                         │  205 páginas + sitemaps     │
                          │  Pagefind + .htaccess       │
                          └─────────────┬───────────────┘
                                        │
@@ -188,7 +193,7 @@ ExtremaduraEsFuturoHoy/
 │   │   ├── articles/                  # Imágenes de las piezas de HOY
 │   │   ├── archive/                   # Imágenes del archivo 2021–2025
 │   │   ├── archive-content/           # Imágenes dentro del contenido
-│   │   ├── youtube/                  # Miniaturas de los 133 vídeos
+│   │   ├── youtube/                  # Miniaturas de los 135 vídeos
 │   │   ├── ediciones/               # Retratos de las 89 sesiones
 │   │   ├── encuentros/               # Carteles de los 7 eventos
 │   │   ├── vimeo/                    # Miniaturas de los 89 vídeos
@@ -200,15 +205,9 @@ ExtremaduraEsFuturoHoy/
 │   ├── logo-header.webp
 │   └── logo-light.webp
 ├── scripts/
-│   ├── sync.ts                        # HOY: temática + autor
-│   ├── import-archive.ts              # WordPress 2021–2025
-│   ├── build-encuentros.ts           # Catálogo de encuentros
-│   ├── localize-media.ts             # Imágenes locales + manifiesto
-│   ├── localize-vimeo.ts              # Vimeo → miniatura + enlace
-│   ├── audit-data.ts                  # Integridad de los datos
-│   ├── verify-offline.ts              # dist/ sin assets remotos
+│   ├── sync.ts                        # HOY (temática + autor) + RSS de YouTube
 │   ├── build-htaccess.ts              # Redirecciones 301
-│   └── validate.ts                    # Validación Zod
+│   └── validate.ts                    # Validación Zod y media local
 ├── src/
 │   ├── components/                    # Sistema de diseño
 │   ├── data/                          # JSON de contenido
@@ -234,7 +233,7 @@ ExtremaduraEsFuturoHoy/
 | Temática de HOY | Piezas 2025–2026 | 16 visibles |
 | Página de autor de HOY | Piezas 2025–2026 | 39 en 3 páginas |
 | WordPress original | Archivo 2021–2025 | 183 |
-| WordPress · feed YouTube | Vídeos | 133 |
+| WordPress + RSS de YouTube | Vídeos | 135 |
 | WordPress · Ediciones anteriores | Sesiones con vídeo | 89 |
 | WordPress + HOY + curación | Eventos | 7 |
 
@@ -401,7 +400,7 @@ Si IONOS permite SSH, se puede sustituir el paso FTP por `rsync` para un desplie
 | `encuentro` | `/encuentros/` y `/encuentros/[slug]/` | Categoría “Encuentros” + convocatorias + crónicas |
 | `evento` | `/encuentros/[slug]/` | `encuentros.json` |
 | `edicion` | `/encuentros/` y su ficha | “Ediciones anteriores” del WordPress |
-| `video` | `/videos/` | Caché de YouTube del WordPress |
+| `video` | `/videos/` | Archivo inicial + RSS diario de YouTube |
 
 ---
 
@@ -417,6 +416,13 @@ Si IONOS permite SSH, se puede sustituir el paso FTP por `rsync` para un desplie
 ---
 
 ## 📋 Historial de versiones
+
+### [v1.4.1] — 2026-12-10
+
+- Corregida la lectura de atributos XML (`@_href`, `@_url`) en el RSS de YouTube de `scripts/sync.ts`, que dejaba `thumbnail` vacío y rompía `npm run validate` en GitHub Actions al entrar vídeos nuevos.
+- Soporte para `link` y `media:thumbnail` como objeto o array y fallback a `hqdefault.jpg`.
+- Corregida `downloadImage()` para reutilizar imágenes `.webp` ya existentes en disco devolviendo sus metadatos locales, preservando `sourceUrl` original en `syncHoy()` y evitando regenerar variantes `480`/`800` existentes.
+- Capturados 2 nuevos vídeos del canal con miniatura local: 135 vídeos en total (222 piezas, 205 páginas, 185 redirecciones).
 
 ### [v1.4.0] — 2026-11-27
 

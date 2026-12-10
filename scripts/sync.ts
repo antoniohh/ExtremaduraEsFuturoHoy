@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { access, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { load } from "cheerio";
@@ -211,8 +212,12 @@ async function downloadImage(
   maxWidth: number,
 ): Promise<{ path: string; bytes: number; sha256: string } | null> {
   try {
-    await access(target);
-    return null; // Ya estaba descargada.
+    const existing = await readFile(target);
+    return {
+      path: target,
+      bytes: existing.byteLength,
+      sha256: createHash("sha256").update(existing).digest("hex"),
+    };
   } catch {
     // Se descarga a continuación.
   }
@@ -226,7 +231,6 @@ async function downloadImage(
       .resize({ width: maxWidth, withoutEnlargement: true })
       .webp({ quality: 80 })
       .toFile(target);
-    const { createHash } = await import("node:crypto");
     return {
       path: target,
       bytes: buffer.byteLength,
@@ -294,8 +298,9 @@ async function syncHoy(): Promise<{ total: number; nuevas: number }> {
 
       const file = path.join(MEDIA_DIR, "articles", `${article.id}.webp`);
       await mkdir(path.dirname(file), { recursive: true });
-      const saved = article.image
-        ? await downloadImage(article.image, file, 1200)
+      const sourceImageUrl = article.image;
+      const saved = sourceImageUrl
+        ? await downloadImage(sourceImageUrl, file, 1200)
         : null;
 
       if (saved) {
@@ -305,17 +310,23 @@ async function syncHoy(): Promise<{ total: number; nuevas: number }> {
             "articles",
             `${article.id}-${width}.webp`,
           );
-          await sharp(file)
-            .resize({ width, withoutEnlargement: true })
-            .webp({ quality: 76 })
-            .toFile(variant)
-            .catch(() => {});
+          const variantExists = await access(variant)
+            .then(() => true)
+            .catch(() => false);
+          if (!variantExists) {
+            await sharp(file)
+              .resize({ width, withoutEnlargement: true })
+              .webp({ quality: 76 })
+              .toFile(variant)
+              .catch(() => {});
+          }
         }
-        article.image = `/media/articles/${article.id}.webp`;
+        const localPath = `/media/articles/${article.id}.webp`;
+        article.image = localPath;
         article.media = [
           {
-            sourceUrl: article.image,
-            localPath: article.image,
+            sourceUrl: sourceImageUrl,
+            localPath,
             sha256: saved.sha256,
             bytes: saved.bytes,
             license: "",
@@ -342,15 +353,27 @@ async function syncHoy(): Promise<{ total: number; nuevas: number }> {
   return { total: all.length, nuevas: nuevas.length };
 }
 
+type FeedLink = {
+  "@_rel"?: string;
+  "@_href"?: string;
+  rel?: string;
+  href?: string;
+};
+
+type FeedThumbnail = {
+  "@_url"?: string;
+  url?: string;
+};
+
 type FeedEntry = {
   "yt:videoId"?: string;
   "videoId"?: string;
   title?: string;
-  link?: { href?: string } | string;
+  link?: FeedLink | FeedLink[] | string;
   published?: string;
   "media:group"?: {
     "media:description"?: string;
-    "media:thumbnail"?: { url?: string };
+    "media:thumbnail"?: FeedThumbnail | FeedThumbnail[];
   };
 };
 
@@ -385,19 +408,38 @@ async function syncVideos(): Promise<{ total: number; nuevas: number }> {
     const id = String(entry["yt:videoId"] ?? entry["videoId"] ?? "");
     if (!id || known.has(id)) continue;
 
+    const links = Array.isArray(entry.link)
+      ? entry.link
+      : entry.link
+        ? [entry.link]
+        : [];
+    const alternateLink =
+      links.find(
+        (item) =>
+          typeof item !== "string" && (item["@_rel"] ?? item.rel) === "alternate",
+      ) ?? links[0];
     const url =
-      typeof entry.link === "string"
-        ? entry.link
-        : String(entry.link?.href ?? `https://www.youtube.com/watch?v=${id}`);
+      typeof alternateLink === "string"
+        ? alternateLink
+        : String(
+            alternateLink?.["@_href"] ??
+              alternateLink?.href ??
+              `https://www.youtube.com/watch?v=${id}`,
+          );
     const title = clean(entry.title ?? "");
     if (!title) continue;
 
-    const thumbnailUrl = entry["media:group"]?.["media:thumbnail"]?.url ?? "";
+    const rawThumbnail = entry["media:group"]?.["media:thumbnail"];
+    const firstThumbnail = Array.isArray(rawThumbnail)
+      ? rawThumbnail[0]
+      : rawThumbnail;
+    const thumbnailUrl =
+      firstThumbnail?.["@_url"] ??
+      firstThumbnail?.url ??
+      `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
     const file = path.join(MEDIA_DIR, "youtube", `${id}.webp`);
     await mkdir(path.dirname(file), { recursive: true });
-    const saved = thumbnailUrl
-      ? await downloadImage(thumbnailUrl, file, 1280)
-      : null;
+    const saved = await downloadImage(thumbnailUrl, file, 1280);
 
     const video: YouTubeVideo = {
       id,

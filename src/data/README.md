@@ -9,7 +9,7 @@ datos, un comando de captura y una comprobación.
 |---|---|---|
 | `noticias-hoy.json` | Piezas de HOY: entrevistas y encuentros de 2025–2026 (39). | `npm run sync`, cada día |
 | `ediciones.json` | Las 183 piezas del WordPress original (2021–2025), con su contenido. | Congelado |
-| `videos.json` | Vídeos del canal de YouTube, con miniatura local. | `npm run sync`, cada día |
+| `videos.json` | Vídeos del canal de YouTube, con miniatura local (135). | `npm run sync`, cada día |
 | `encuentros.json` | Catálogo de encuentros: 7 eventos, 89 ediciones con vídeo y 3 crónicas. | Congelado |
 | `sync-status.json` | Última ejecución del sync. | `npm run sync` |
 | `raw/` | Evidencia cruda de la gran captura de noviembre (WordPress, HOY y Vimeo). | No se toca |
@@ -22,8 +22,7 @@ datos, un comando de captura y una comprobación.
    autor, compara con `noticias-hoy.json` y solo entra a buscar las piezas
    nuevas. Cada pieza se clasifica en `entrevista` o `encuentro`, se descarga
    su imagen y se guarda con procedencia. Lo ya guardado no se toca nunca.
-2. **YouTube.** Lee el RSS oficial del canal y añade los vídeos que falten,
-   con su miniatura descargada.
+2. **YouTube.** Lee el RSS oficial del canal (atributos XML `@_href` y `@_url`, con fallback a `hqdefault.jpg`) y añade los vídeos que falten, descargando o reutilizando su miniatura local en `public/media/youtube/`.
 
 Si una fuente falla, se conserva lo que hay y se deja un aviso en
 `sync-status.json`. Ninguna ejecución puede reducir el número de registros.
