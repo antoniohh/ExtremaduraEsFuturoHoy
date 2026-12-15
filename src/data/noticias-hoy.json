@@ -1,5 +1,51 @@
 [
   {
+    "id": "casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt",
+    "source": "hoy",
+    "sourceId": "casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt",
+    "sourceUrl": "https://www.hoy.es/economia/casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt.html",
+    "href": "https://www.hoy.es/economia/casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt.html",
+    "title": "De hornos de leña a vender productos extremeños en Francia",
+    "excerpt": "Extremadura es Futuro HOY descubre cómo la cuarta generación de Casa Pinito ha sabido combinar tradición, comercio electrónico e inteligencia artificial sin renunciar a sus raíces",
+    "contentHtml": "",
+    "image": "/media/articles/casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt.webp",
+    "imageWidth": 1200,
+    "imageHeight": 838,
+    "authorName": "Daniel Vaquerizo",
+    "authorUrl": "https://www.hoy.es/autor/daniel-vaquerizo-7580.html",
+    "section": "Economia",
+    "categories": [],
+    "publishedAt": "2026-12-15T12:06:17+01:00",
+    "modifiedAt": "2026-12-15T12:10:09+01:00",
+    "kind": "entrevista",
+    "tags": [
+      "Internet",
+      "Cabeza del Buey",
+      "Extremadura",
+      "Extremadura Es Futuro HOY"
+    ],
+    "featured": false,
+    "fetchedAt": "2026-12-15T17:43:00.224Z",
+    "provenance": {
+      "source": "hoy",
+      "sourceId": "casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt",
+      "sourceUrl": "https://www.hoy.es/economia/casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt.html",
+      "capturedAt": "2026-12-15T17:43:00.224Z",
+      "method": "html-jsonld",
+      "rawRef": "",
+      "contentHash": ""
+    },
+    "media": [
+      {
+        "sourceUrl": "https://s2.ppllstatics.com/hoy/www/multimedia/noticias/2026/12/15/Jose%20Manuel%20Garcia%20Gil%20y%20Daniel%20Vaquerizo%20entrevista%20en%20Casa%20Pinito%20de%20Cabeza%20del%20Buey%20Extremadura%20es%20Futuro%20HOY-kJw-U40877700731bfG-1200x840@Hoy.jpg",
+        "localPath": "/media/articles/casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt.webp",
+        "sha256": "92f4ae4182d218f0bca82f40520a2bc34b59b4146260153131bbc4b909faad8e",
+        "bytes": 176344,
+        "license": ""
+      }
+    ]
+  },
+  {
     "id": "diego-arturo-hernandez-defiende-importancia-actitud-frente-20261125185136-nt",
     "source": "hoy",
     "sourceId": "diego-arturo-hernandez-defiende-importancia-actitud-frente-20261125185136-nt",
