@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:37:42.220Z",
+  "generatedAt": "2026-12-17T03:57:09.202Z",
   "sources": {
     "hoy": {
       "url": "https://www.hoy.es/tematicas/extremadura-es-futuro-hoy.html",
@@ -11,5 +11,7 @@
     }
   },
   "total": 40,
-  "errors": []
+  "errors": [
+    "HOY temática no accesible: HTTP 403. Se conservan las 40 piezas guardadas."
+  ]
 }
