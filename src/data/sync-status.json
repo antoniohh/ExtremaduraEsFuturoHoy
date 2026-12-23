@@ -1,15 +1,17 @@
 {
-  "generatedAt": "2026-12-22T04:54:20.512Z",
+  "generatedAt": "2026-12-23T04:05:14.745Z",
   "sources": {
     "hoy": {
       "url": "https://www.hoy.es/tematicas/extremadura-es-futuro-hoy.html",
-      "count": 40
+      "count": 41
     },
     "youtube": {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1I4SH_7zLg7ILl7Ens1rsA",
       "count": 137
     }
   },
-  "total": 40,
-  "errors": []
+  "total": 41,
+  "errors": [
+    "YouTube RSS no accesible: HTTP 503. Se conservan los 137 vídeos guardados."
+  ]
 }

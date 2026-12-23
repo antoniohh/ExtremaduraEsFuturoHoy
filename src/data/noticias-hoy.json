@@ -1,5 +1,53 @@
 [
   {
+    "id": "chocolate-moro-premios-extremadura-futuro-20261222104420-nt",
+    "source": "hoy",
+    "sourceId": "chocolate-moro-premios-extremadura-futuro-20261222104420-nt",
+    "sourceUrl": "https://www.hoy.es/economia/chocolate-moro-premios-extremadura-futuro-20261222104420-nt.html",
+    "href": "https://www.hoy.es/economia/chocolate-moro-premios-extremadura-futuro-20261222104420-nt.html",
+    "title": "De perder todo en Nicaragua a ganar premios internacionales desde Extremadura",
+    "excerpt": "Fernando Moro cuenta cómo convirtió el regreso a su tierra en una empresa con cuatro reconocimientos internacionales",
+    "contentHtml": "",
+    "image": "/media/articles/chocolate-moro-premios-extremadura-futuro-20261222104420-nt.webp",
+    "imageWidth": 1200,
+    "imageHeight": 839,
+    "authorName": "Daniel Vaquerizo",
+    "authorUrl": "https://www.hoy.es/autor/daniel-vaquerizo-7580.html",
+    "section": "Economia",
+    "categories": [],
+    "publishedAt": "2026-12-22T12:09:28+01:00",
+    "modifiedAt": "2026-12-22T12:13:38+01:00",
+    "kind": "entrevista",
+    "tags": [
+      "Premios",
+      "Llerena",
+      "Extremadura",
+      "Nicaragua",
+      "cacao",
+      "Extremadura Es Futuro HOY"
+    ],
+    "featured": false,
+    "fetchedAt": "2026-12-23T04:05:08.988Z",
+    "provenance": {
+      "source": "hoy",
+      "sourceId": "chocolate-moro-premios-extremadura-futuro-20261222104420-nt",
+      "sourceUrl": "https://www.hoy.es/economia/chocolate-moro-premios-extremadura-futuro-20261222104420-nt.html",
+      "capturedAt": "2026-12-23T04:05:08.989Z",
+      "method": "html-jsonld",
+      "rawRef": "",
+      "contentHash": ""
+    },
+    "media": [
+      {
+        "sourceUrl": "https://s2.ppllstatics.com/hoy/www/multimedia/noticias/2026/12/21/Fernando%20Moro%20y%20Daniel%20Vaquerizo%20entrevista%20Chocolate%20Moro%2022-12-26%20tres-kS1B-U40990914285kaF-1200x840@Hoy.jpg",
+        "localPath": "/media/articles/chocolate-moro-premios-extremadura-futuro-20261222104420-nt.webp",
+        "sha256": "76fa977ae4b28181402f5c30989a07f73753ecedcbf4ac78d857a4d32407e63f",
+        "bytes": 140223,
+        "license": ""
+      }
+    ]
+  },
+  {
     "id": "casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt",
     "source": "hoy",
     "sourceId": "casa-pinito-vender-productos-extremadura-futuro-20261215111557-nt",
